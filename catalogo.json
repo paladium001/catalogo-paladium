@@ -3348,6 +3348,16 @@
       "available": true
     },
     {
+      "name": "PASTILLA DE FRENO EVOL AKT 110",
+      "reference": "P018",
+      "price": 5100,
+      "category": "Frenos",
+      "image": "./imagenes/repuestos/frenos/PASTILLA DE FRENO EVOL AKT 110.png",
+      "stock": 15,
+      "available": true,
+      "id": "485"
+    },
+    {
       "id": "333",
       "name": "PASTILLAS DE FRENO VIVA/BEST/CBZ NORTH PANTHER",
       "reference": "PTR108",
@@ -4846,16 +4856,6 @@
       "stock": 0,
       "available": false,
       "id": "484"
-    },
-    {
-      "name": "PASTILLA DE FRENO EVOL AKT 110",
-      "reference": "P018",
-      "price": 5100,
-      "category": "Frenos",
-      "image": "./imagenes/repuestos/frenos/PASTILLA DE FRENO EVOL AKT 110.png",
-      "stock": 15,
-      "available": true,
-      "id": "485"
     }
   ]
 }
