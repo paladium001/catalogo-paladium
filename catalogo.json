@@ -2130,12 +2130,12 @@
     {
       "id": "213",
       "name": "LLANTA PANTHER 130/70-12 TL PISTERA",
-      "reference": "",
+      "reference": "GEO017",
       "price": 107200,
       "category": "Llantas",
       "image": "",
-      "stock": 0,
-      "available": false
+      "stock": 3,
+      "available": true
     },
     {
       "id": "214",
