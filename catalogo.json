@@ -768,6 +768,16 @@
       "available": false
     },
     {
+      "name": "CADENA CORAZA 428H-132",
+      "reference": "8408",
+      "price": 19300,
+      "category": "Bujes y cadenas",
+      "image": "./imagenes/repuestos/bujes-y-cadenas/CADENA CORAZA 428H-132 - Ref. 8408.png",
+      "stock": 20,
+      "available": true,
+      "id": "442"
+    },
+    {
       "id": "75",
       "name": "CADENA 520H-120 NORTH PANTHR",
       "reference": "Rep162",
@@ -4416,16 +4426,6 @@
       "stock": 0,
       "available": false,
       "id": "441"
-    },
-    {
-      "name": "CADENA CORAZA 428H-132",
-      "reference": "8408",
-      "price": 19300,
-      "category": "Bujes y cadenas",
-      "image": "",
-      "stock": 20,
-      "available": true,
-      "id": "442"
     },
     {
       "name": "CRUCETA ECONOMICA CENTAURO",
