@@ -2023,7 +2023,7 @@
       "reference": "GEO211",
       "price": 112800,
       "category": "Llantas",
-      "image": "",
+      "image": "./imagenes/llantas/LLANTA PANTHER 100-80-17 TL TIPO MICHELLIN GEO211.png",
       "stock": 0,
       "available": false
     },
@@ -2133,7 +2133,7 @@
       "reference": "GEO017",
       "price": 107200,
       "category": "Llantas",
-      "image": "",
+      "image": "./imagenes/llantas/LLANTA PANTHER 130-70-12 TL PISTERA  GEO017.png",
       "stock": 3,
       "available": true
     },
@@ -4762,7 +4762,7 @@
       "reference": "GEO329",
       "price": 130000,
       "category": "Llantas",
-      "image": "",
+      "image": "./imagenes/llantas/LLANTA PANTHER 100-90-17 TL TIPO PIRELLI MT 60 GEO329.png",
       "stock": 1,
       "available": true,
       "id": "476"
@@ -4772,7 +4772,7 @@
       "reference": "GEO052",
       "price": 118400,
       "category": "Llantas",
-      "image": "",
+      "image": "./imagenes/llantas/LLANTA PANTHER 110-80-17 TL LAGARTO GEO052.png",
       "stock": 2,
       "available": true,
       "id": "477"
@@ -4782,7 +4782,7 @@
       "reference": "GEO031",
       "price": 64100,
       "category": "Llantas",
-      "image": "",
+      "image": "./imagenes/llantas/LLANTA PANTHER 275-17 TL MORITA GEO031.png",
       "stock": 4,
       "available": true,
       "id": "478"
@@ -4792,7 +4792,7 @@
       "reference": "GEO032",
       "price": 71900,
       "category": "Llantas",
-      "image": "",
+      "image": "./imagenes/llantas/LLANTA PANTHER 275-18 TL MORITA - GEO032.png",
       "stock": 2,
       "available": true,
       "id": "479"
@@ -4802,7 +4802,7 @@
       "reference": "GEO679",
       "price": 68600,
       "category": "Llantas",
-      "image": "",
+      "image": "./imagenes/llantas/LLANTA PANTHER 275-18 TL TIPO MICHELLIN -GEO679.png",
       "stock": 3,
       "available": true,
       "id": "480"
