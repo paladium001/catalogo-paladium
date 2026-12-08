@@ -21,7 +21,7 @@
       "id": "1",
       "name": "ACEITE 20W-50 / 5000",
       "reference": "",
-      "price": 346600,
+      "price": 28800,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE 20W50 5000.png",
       "stock": 0,
@@ -54,7 +54,7 @@
       "price": 5800,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE BARRAS.png",
-      "stock": 17,
+      "stock": 12,
       "available": true
     },
     {
@@ -74,8 +74,8 @@
       "price": 24500,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE MOBIL 4T 20W-50-R++-UND.png",
-      "available": false,
-      "stock": 0
+      "available": true,
+      "stock": 12
     },
     {
       "id": "7",
@@ -104,7 +104,7 @@
       "price": 2000,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 22,
+      "stock": 48,
       "available": true
     },
     {
@@ -114,7 +114,7 @@
       "price": 2600,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 29,
+      "stock": 49,
       "available": true
     },
     {
@@ -124,7 +124,7 @@
       "price": 1900,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 18,
+      "stock": 40,
       "available": true
     },
     {
@@ -134,7 +134,7 @@
       "price": 2300,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 48,
+      "stock": 63,
       "available": true
     },
     {
@@ -144,7 +144,7 @@
       "price": 2100,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 33,
+      "stock": 67,
       "available": true
     },
     {
@@ -154,7 +154,7 @@
       "price": 2700,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 26,
+      "stock": 34,
       "available": true
     },
     {
@@ -164,7 +164,7 @@
       "price": 3800,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 17,
+      "stock": 2,
       "available": true
     },
     {
@@ -174,8 +174,8 @@
       "price": 4300,
       "category": "Rodamientos",
       "image": "",
-      "stock": 14,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "17",
@@ -184,8 +184,8 @@
       "price": 2400,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 33,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "18",
@@ -194,7 +194,7 @@
       "price": 2200,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 110,
+      "stock": 70,
       "available": true
     },
     {
@@ -204,7 +204,7 @@
       "price": 2000,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 23,
+      "stock": 1,
       "available": true
     },
     {
@@ -214,8 +214,8 @@
       "price": 2000,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 27,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "21",
@@ -224,8 +224,8 @@
       "price": 2300,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 21,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "22",
@@ -234,8 +234,8 @@
       "price": 5300,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 9,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "23",
@@ -244,7 +244,7 @@
       "price": 2100,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 17,
+      "stock": 5,
       "available": true
     },
     {
@@ -254,8 +254,8 @@
       "price": 2200,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 17,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "25",
@@ -264,7 +264,7 @@
       "price": 3000,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 20,
+      "stock": 9,
       "available": true
     },
     {
@@ -274,7 +274,7 @@
       "price": 5600,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA THUNDER.png",
-      "stock": 6,
+      "stock": 10,
       "available": true
     },
     {
@@ -284,7 +284,7 @@
       "price": 10900,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA C70-BEST-AX4-VIVA R EVOLUTION.png",
-      "stock": 16,
+      "stock": 2,
       "available": true
     },
     {
@@ -294,7 +294,7 @@
       "price": 13600,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA DT125 - BWS100-TBR125-XTZ125 MV.png",
-      "stock": 10,
+      "stock": 7,
       "available": true
     },
     {
@@ -304,7 +304,7 @@
       "price": 9600,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA ECO DELANTERA - AGILITY CBF150-SPLENDOR.png",
-      "stock": 45,
+      "stock": 38,
       "available": true
     },
     {
@@ -314,7 +314,7 @@
       "price": 10900,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA FRENO AX-100-115-BOXER CT-DISCOVER100.png",
-      "stock": 23,
+      "stock": 20,
       "available": true
     },
     {
@@ -324,7 +324,7 @@
       "price": 10900,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA FRENO - C90-AKT110-ECODELUXE TRASERA.png",
-      "stock": 13,
+      "stock": 5,
       "available": true
     },
     {
@@ -334,7 +334,7 @@
       "price": 10800,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA FRENO FZ16-LIBERO100-YBR125-XTZ125-CRYPTON115.png",
-      "stock": 22,
+      "stock": 14,
       "available": true
     },
     {
@@ -344,7 +344,7 @@
       "price": 23700,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA OSAKA AKT125 - NKD.png",
-      "stock": 2,
+      "stock": 3,
       "available": true
     },
     {
@@ -354,7 +354,7 @@
       "price": 11300,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA PULSAR 135-180-DISCOVERY125-180.png",
-      "stock": 6,
+      "stock": 2,
       "available": true
     },
     {
@@ -364,8 +364,8 @@
       "price": 35400,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/BATERIA GEL PANTHER 12N2.5-BS BOXER.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "36",
@@ -564,7 +564,7 @@
       "price": 929,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/BOMBILLO STOP 12V NORTH PANTHER.png",
-      "stock": 88,
+      "stock": 78,
       "available": true
     },
     {
@@ -584,7 +584,7 @@
       "price": 13200,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/BOMBILLO TRICETA LED (3 CARAS) CERAMICA.png",
-      "stock": 7,
+      "stock": 4,
       "available": true
     },
     {
@@ -594,7 +594,7 @@
       "price": 4000,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/BUJE CATALINA ECO DELUXE.png",
-      "stock": 15,
+      "stock": 10,
       "available": true
     },
     {
@@ -604,7 +604,7 @@
       "price": 3900,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/BUJE PORTA SPROCKET AKT NKD NORTH PANTHR.png",
-      "stock": 9,
+      "stock": 2,
       "available": true
     },
     {
@@ -614,8 +614,8 @@
       "price": 6500,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/BUJE PORTA SPROCKET BOXER CT NORTH PLANTHR.png",
-      "stock": 7,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "61",
@@ -624,7 +624,7 @@
       "price": 2400,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/BUJE PORTA SPROCKET CB110 NORTH PANTHR.png",
-      "stock": 5,
+      "stock": 2,
       "available": true
     },
     {
@@ -654,7 +654,7 @@
       "price": 4000,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/BUJE TIJERA AKT-125 SPORT.png",
-      "stock": 7,
+      "stock": 6,
       "available": true
     },
     {
@@ -674,7 +674,7 @@
       "price": 3600,
       "category": "Bujías",
       "image": "./imagenes/repuestos/bujias/BUJIA THUNDER.png",
-      "stock": 80,
+      "stock": 70,
       "available": true
     },
     {
@@ -724,7 +724,7 @@
       "price": 17900,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENA 420H-120.png",
-      "stock": 1,
+      "stock": 4,
       "available": true
     },
     {
@@ -734,7 +734,7 @@
       "price": 22200,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENA 420H-124.png",
-      "stock": 6,
+      "stock": 4,
       "available": true
     },
     {
@@ -744,8 +744,8 @@
       "price": 23200,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENA 428H-132 DORADA NORTH PANTHER.png",
-      "stock": 0,
-      "available": false
+      "stock": 2,
+      "available": true
     },
     {
       "id": "74",
@@ -754,8 +754,8 @@
       "price": 18300,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENA 428H-132 NORTH PANTHR.png",
-      "stock": 4,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "75",
@@ -774,8 +774,8 @@
       "price": 25000,
       "category": "Bujes y cadenas",
       "image": "",
-      "stock": 0,
-      "available": false
+      "stock": 8,
+      "available": true
     },
     {
       "id": "77",
@@ -784,8 +784,8 @@
       "price": 8600,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENILLA BOXER CT 100 NORTH PANTHR.png",
-      "stock": 20,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "78",
@@ -794,8 +794,8 @@
       "price": 13500,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENILLA CB110 25H-88L.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "79",
@@ -804,8 +804,8 @@
       "price": 8200,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENILLA ECO DELUXE 25H-88L.png",
-      "stock": 4,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "80",
@@ -814,8 +814,8 @@
       "price": 42900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CALIBRADOR 150 LB HEXAGONAL USA.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "81",
@@ -834,8 +834,8 @@
       "price": 17000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CALIBRADOR PEQUEÑO 120 PSI (CENTAURO).png",
-      "stock": 0,
-      "available": false
+      "stock": 4,
+      "available": true
     },
     {
       "id": "83",
@@ -844,7 +844,7 @@
       "price": 27900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CALIBRADOR RECTO LARGO 150 PSI (CENTAURO).png",
-      "stock": 4,
+      "stock": 9,
       "available": true
     },
     {
@@ -854,7 +854,7 @@
       "price": 60300,
       "category": "Campanas",
       "image": "./imagenes/repuestos/campanas/CAMPANA BOXER CT 100 DELANTERA KCC.png",
-      "stock": 12,
+      "stock": 2,
       "available": true
     },
     {
@@ -864,7 +864,7 @@
       "price": 55800,
       "category": "Campanas",
       "image": "./imagenes/repuestos/campanas/CAMPANA BOXER CT 100 TRASERA NORTH PANTHR.png",
-      "stock": 2,
+      "stock": 1,
       "available": true
     },
     {
@@ -884,8 +884,8 @@
       "price": 61300,
       "category": "Campanas",
       "image": "./imagenes/repuestos/campanas/CAMPANA ECO DELUXE TRASERA NORTH PANTHR.png",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "88",
@@ -894,8 +894,8 @@
       "price": 2000,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/CAPUCHON BUJIA ROJO DR IP2.png",
-      "stock": 0,
-      "available": false
+      "stock": 19,
+      "available": true
     },
     {
       "id": "89",
@@ -904,7 +904,7 @@
       "price": 1800,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/CAPUCHON BUJIA UNIVERSAL.png",
-      "stock": 19,
+      "stock": 20,
       "available": true
     },
     {
@@ -914,7 +914,7 @@
       "price": 5200,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA - PULSAR IIDISCOVER 125 ST135PLATINO.png",
-      "stock": 20,
+      "stock": 14,
       "available": true
     },
     {
@@ -924,7 +924,7 @@
       "price": 5400,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA AKT EVO  GN 125GS125.png",
-      "stock": 14,
+      "stock": 6,
       "available": true
     },
     {
@@ -934,7 +934,7 @@
       "price": 5000,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA AXFR  BEST VIVAX EN ESTRELLA.png",
-      "stock": 6,
+      "stock": 20,
       "available": true
     },
     {
@@ -944,8 +944,8 @@
       "price": 4000,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA BIZCB110WAVE100.png",
-      "stock": 0,
-      "available": false
+      "stock": 33,
+      "available": true
     },
     {
       "id": "94",
@@ -954,7 +954,7 @@
       "price": 3600,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA BOXER CT 100PLATINODISCOVERY 100.png",
-      "stock": 13,
+      "stock": 32,
       "available": true
     },
     {
@@ -964,7 +964,7 @@
       "price": 4800,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA CBF125DREAM NEOCB 125F.png",
-      "stock": 22,
+      "stock": 8,
       "available": true
     },
     {
@@ -974,7 +974,7 @@
       "price": 5600,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA DR CBF150 INVICTA.png",
-      "stock": 8,
+      "stock": 9,
       "available": true
     },
     {
@@ -984,7 +984,7 @@
       "price": 3300,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA ECO DELUXEC90C70AKT 110.png",
-      "stock": 9,
+      "stock": 22,
       "available": true
     },
     {
@@ -994,7 +994,7 @@
       "price": 4000,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA FZ16YBRLIBERO 125.png",
-      "stock": 18,
+      "stock": 17,
       "available": true
     },
     {
@@ -1004,7 +1004,7 @@
       "price": 4300,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA RXCRYPTONAKTSLNKD.png",
-      "stock": 17,
+      "stock": 20,
       "available": true
     },
     {
@@ -1014,7 +1014,7 @@
       "price": 4600,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA TVS 100 SPORT.png",
-      "stock": 3,
+      "stock": 7,
       "available": true
     },
     {
@@ -1024,8 +1024,8 @@
       "price": 79900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CAUCHO LONA 1KG.png",
-      "stock": 7,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "102",
@@ -1034,8 +1034,8 @@
       "price": 360,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/insumos/CAUCHO TR-500.png",
-      "stock": 0,
-      "available": false
+      "stock": 50,
+      "available": true
     },
     {
       "id": "103",
@@ -1044,7 +1044,7 @@
       "price": 13000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CAUCHO VULCANIZANTE ECONOMICO.png",
-      "stock": 110,
+      "stock": 3,
       "available": true
     },
     {
@@ -1054,7 +1054,7 @@
       "price": 57900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CAUCHO VULCANIZANTE VIPAL.png",
-      "stock": 17,
+      "stock": 5,
       "available": true
     },
     {
@@ -1064,7 +1064,7 @@
       "price": 31300,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CORTA CADENA.png",
-      "stock": 6,
+      "stock": 2,
       "available": true
     },
     {
@@ -1074,8 +1074,8 @@
       "price": 3600,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CUCHILLA CORTE CUADRADO C.3.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "107",
@@ -1084,8 +1084,8 @@
       "price": 17400,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/CUNA DIR AKT125TTR150XM180.png",
-      "stock": 0,
-      "available": false
+      "stock": 1,
+      "available": true
     },
     {
       "id": "108",
@@ -1094,8 +1094,8 @@
       "price": 8300,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/CUNA DIR BALINES AKT SJ-NKD-TT125-XL125-ECO100-STORM125.png",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "109",
@@ -1104,8 +1104,8 @@
       "price": 9700,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/DIRECCIONAL BYWARD HONDA CB 100 CRISTAL.png",
-      "stock": 0,
-      "available": false
+      "stock": 8,
+      "available": true
     },
     {
       "id": "110",
@@ -1124,7 +1124,7 @@
       "price": 5600,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/EJE AKT NKD TRASERO NORTH PANTHR.png",
-      "stock": 8,
+      "stock": 4,
       "available": true
     },
     {
@@ -1134,7 +1134,7 @@
       "price": 5600,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/EJE BOXER CT TRASERO NORTH PANTHR.png",
-      "stock": 4,
+      "stock": 5,
       "available": true
     },
     {
@@ -1144,8 +1144,8 @@
       "price": 5600,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/EJE CB110-125-150 TRASDERO NORTH PANTHR.png",
-      "stock": 5,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "114",
@@ -1174,8 +1174,8 @@
       "price": 5800,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/EJE TRASERO ECO DLX.png",
-      "stock": 0,
-      "available": false
+      "stock": 1,
+      "available": true
     },
     {
       "id": "117",
@@ -1184,8 +1184,8 @@
       "price": 5200,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/EJE TRASERO RX100-115.png",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "118",
@@ -1194,8 +1194,8 @@
       "price": 720,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/insumos/EMPAQUE PITORRO.png",
-      "stock": 0,
-      "available": false
+      "stock": 90,
+      "available": true
     },
     {
       "id": "119",
@@ -1214,8 +1214,8 @@
       "price": 10900,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO AKT 10MM.png",
-      "stock": 0,
-      "available": false
+      "stock": 10,
+      "available": true
     },
     {
       "id": "121",
@@ -1224,7 +1224,7 @@
       "price": 13000,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO BOXER ROSCA 10MM.png",
-      "stock": 10,
+      "stock": 4,
       "available": true
     },
     {
@@ -1234,7 +1234,7 @@
       "price": 9200,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO CB 110-AKT NKD.png",
-      "stock": 4,
+      "stock": 10,
       "available": true
     },
     {
@@ -1244,8 +1244,8 @@
       "price": 11300,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO CRYPTON 1115.png",
-      "stock": 0,
-      "available": false
+      "stock": 9,
+      "available": true
     },
     {
       "id": "124",
@@ -1254,7 +1254,7 @@
       "price": 10800,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO PULSAR NS YAMATECH.png",
-      "stock": 9,
+      "stock": 10,
       "available": true
     },
     {
@@ -1264,7 +1264,7 @@
       "price": 13000,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO SUZUKI BEST 8MM PAR.png",
-      "stock": 10,
+      "stock": 3,
       "available": true
     },
     {
@@ -1274,7 +1274,7 @@
       "price": 12800,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO AGILITY 125.png",
-      "stock": 3,
+      "stock": 10,
       "available": true
     },
     {
@@ -1284,8 +1284,8 @@
       "price": 11800,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO ECO DELUXE.png",
-      "stock": 10,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "128",
@@ -1294,7 +1294,7 @@
       "price": 2800,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/FILTRO DE ACEITE BOXER CT-BM 150-PULSAR.png",
-      "stock": 11,
+      "stock": 13,
       "available": true
     },
     {
@@ -1304,7 +1304,7 @@
       "price": 3600,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/FILTRO DE ACEITE CRYPTON 115-YBR250-YZF-R-15-XTXZ 125-250.png",
-      "stock": 13,
+      "stock": 18,
       "available": true
     },
     {
@@ -1314,7 +1314,7 @@
       "price": 3200,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/FILTRO DE ACEITE GN 125-VIVA-GS125-APACHE-GIXXER150-SF NORTH PANTHR.png",
-      "stock": 19,
+      "stock": 15,
       "available": true
     },
     {
@@ -1334,7 +1334,7 @@
       "price": 1200,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/FILTRO DE GASOLINA KCC.png",
-      "stock": 15,
+      "stock": 34,
       "available": true
     },
     {
@@ -1344,7 +1344,7 @@
       "price": 3000,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FLASHER 12V UNIVERSAL NORH PANTHER.png",
-      "stock": 54,
+      "stock": 10,
       "available": true
     },
     {
@@ -1354,7 +1354,7 @@
       "price": 180,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE MINI 10A.png",
-      "stock": 10,
+      "stock": 95,
       "available": true
     },
     {
@@ -1374,7 +1374,7 @@
       "price": 7900,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE X100 (VIDRIO).png",
-      "stock": 95,
+      "stock": 8,
       "available": true
     },
     {
@@ -1384,7 +1384,7 @@
       "price": 14300,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE X100 10AMP(CUADRADO).png",
-      "stock": 8,
+      "stock": 2,
       "available": true
     },
     {
@@ -1394,8 +1394,8 @@
       "price": 13800,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE X100 15AMP (CUADRARO).png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "139",
@@ -1404,8 +1404,8 @@
       "price": 13800,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLES X100 20AMP (CUADRADO).png",
-      "stock": 0,
-      "available": false
+      "stock": 80,
+      "available": true
     },
     {
       "id": "140",
@@ -1414,7 +1414,7 @@
       "price": 13800,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE X100 25AMP (CUADRARO).png",
-      "stock": 80,
+      "stock": 82,
       "available": true
     },
     {
@@ -1464,7 +1464,7 @@
       "price": 1200,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR 3 METROS.png",
-      "stock": 107,
+      "stock": 92,
       "available": true
     },
     {
@@ -1474,7 +1474,7 @@
       "price": 5300,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 10,
+      "stock": 9,
       "available": true
     },
     {
@@ -1494,7 +1494,7 @@
       "price": 8000,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 7,
+      "stock": 6,
       "available": true
     },
     {
@@ -1504,7 +1504,7 @@
       "price": 4900,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 8,
+      "stock": 7,
       "available": true
     },
     {
@@ -1514,7 +1514,7 @@
       "price": 4200,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 12,
+      "stock": 11,
       "available": true
     },
     {
@@ -1524,7 +1524,7 @@
       "price": 10900,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 9,
+      "stock": 8,
       "available": true
     },
     {
@@ -1534,7 +1534,7 @@
       "price": 10800,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 12,
+      "stock": 11,
       "available": true
     },
     {
@@ -1544,7 +1544,7 @@
       "price": 6400,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 15,
+      "stock": 13,
       "available": true
     },
     {
@@ -1554,8 +1554,8 @@
       "price": 10500,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "156",
@@ -1564,7 +1564,7 @@
       "price": 8000,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 9,
+      "stock": 7,
       "available": true
     },
     {
@@ -1604,8 +1604,8 @@
       "price": 8500,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "161",
@@ -1624,7 +1624,7 @@
       "price": 6800,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 7,
+      "stock": 3,
       "available": true
     },
     {
@@ -1634,7 +1634,7 @@
       "price": 4100,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 7,
+      "stock": 5,
       "available": true
     },
     {
@@ -1644,7 +1644,7 @@
       "price": 7500,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 12,
+      "stock": 8,
       "available": true
     },
     {
@@ -1654,7 +1654,7 @@
       "price": 900,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH CABEZA PLASTICA.png",
-      "stock": 198,
+      "stock": 128,
       "available": true
     },
     {
@@ -1664,7 +1664,7 @@
       "price": 6900,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 8,
+      "stock": 7,
       "available": true
     },
     {
@@ -1684,7 +1684,7 @@
       "price": 4900,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 5,
+      "stock": 4,
       "available": true
     },
     {
@@ -1694,8 +1694,8 @@
       "price": 5000,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "170",
@@ -1714,7 +1714,7 @@
       "price": 8500,
       "category": "Guaya freno",
       "image": "./imagenes/repuestos/guaya-freno/GUAYA FRENO.png",
-      "stock": 8,
+      "stock": 6,
       "available": true
     },
     {
@@ -1724,7 +1724,7 @@
       "price": 7900,
       "category": "Guaya freno",
       "image": "./imagenes/repuestos/guaya-freno/GUAYA FRENO.png",
-      "stock": 11,
+      "stock": 9,
       "available": true
     },
     {
@@ -1734,7 +1734,7 @@
       "price": 6800,
       "category": "Guaya freno",
       "image": "./imagenes/repuestos/guaya-freno/GUAYA FRENO.png",
-      "stock": 7,
+      "stock": 5,
       "available": true
     },
     {
@@ -1764,8 +1764,8 @@
       "price": 24300,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/INFLALLANTAS LARGO (35 CM) NACIONAL.png",
-      "stock": 10,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "177",
@@ -1774,7 +1774,7 @@
       "price": 35800,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/INFLALLANTAS LARGO HEMBRA (35 CM) QUALITY.png",
-      "stock": 3,
+      "stock": 5,
       "available": true
     },
     {
@@ -1794,7 +1794,7 @@
       "price": 49300,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE ACERADO.png",
-      "stock": 6,
+      "stock": 4,
       "available": true
     },
     {
@@ -1814,7 +1814,7 @@
       "price": 45100,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE ACERADO.png",
-      "stock": 6,
+      "stock": 4,
       "available": true
     },
     {
@@ -1834,7 +1834,7 @@
       "price": 44600,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE ACERADO.png",
-      "stock": 3,
+      "stock": 2,
       "available": true
     },
     {
@@ -1944,7 +1944,7 @@
       "price": 4600,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/KIT RETENES DE MOTOR CB110.png",
-      "stock": 10,
+      "stock": 9,
       "available": true
     },
     {
@@ -1954,7 +1954,7 @@
       "price": 4600,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/KIT RETENES DE MOTOR ECODELUX.png",
-      "stock": 7,
+      "stock": 6,
       "available": true
     },
     {
@@ -1974,7 +1974,7 @@
       "price": 1900,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/KIT TORNILLO SPORCKET EVOL HONDA CB110-ECODELUX.png",
-      "stock": 9,
+      "stock": 4,
       "available": true
     },
     {
@@ -2004,8 +2004,8 @@
       "price": 4200,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/LIQUIDO PARA FRENOS DOT 4 120CC.png",
-      "stock": 8,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "201",
@@ -2074,8 +2074,8 @@
       "price": 121700,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO016.webp",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "208",
@@ -2104,7 +2104,7 @@
       "price": 96100,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO018.webp",
-      "stock": 4,
+      "stock": 2,
       "available": true
     },
     {
@@ -2114,8 +2114,8 @@
       "price": 121700,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO013.webp",
-      "stock": 0,
-      "available": false
+      "stock": 1,
+      "available": true
     },
     {
       "id": "212",
@@ -2154,8 +2154,8 @@
       "price": 127400,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO014.webp",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "216",
@@ -2174,8 +2174,8 @@
       "price": 140600,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO215.webp",
-      "stock": 0,
-      "available": false
+      "stock": 2,
+      "available": true
     },
     {
       "id": "218",
@@ -2194,8 +2194,8 @@
       "price": 62600,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO099.webp",
-      "stock": 0,
-      "available": false
+      "stock": 9,
+      "available": true
     },
     {
       "id": "220",
@@ -2204,8 +2204,8 @@
       "price": 76000,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO301.webp",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "221",
@@ -2264,7 +2264,7 @@
       "price": 76400,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO036.webp",
-      "stock": 3,
+      "stock": 9,
       "available": true
     },
     {
@@ -2274,8 +2274,8 @@
       "price": 84900,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO027.webp",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "228",
@@ -2284,7 +2284,7 @@
       "price": 78600,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO038.webp",
-      "stock": 5,
+      "stock": 11,
       "available": true
     },
     {
@@ -2344,7 +2344,7 @@
       "price": 96100,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO015.webp",
-      "stock": 5,
+      "stock": 4,
       "available": true
     },
     {
@@ -2354,8 +2354,8 @@
       "price": 93900,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO044.webp",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "236",
@@ -2404,7 +2404,7 @@
       "price": 101700,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO040.webp",
-      "stock": 3,
+      "stock": 2,
       "available": true
     },
     {
@@ -2424,7 +2424,7 @@
       "price": 11600,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/MANGO AGUJA CROMADA CARRO.png",
-      "stock": 10,
+      "stock": 9,
       "available": true
     },
     {
@@ -2434,7 +2434,7 @@
       "price": 11600,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/MANGO AGUJA CROMADA MOTO.png",
-      "stock": 8,
+      "stock": 5,
       "available": true
     },
     {
@@ -2444,7 +2444,7 @@
       "price": 1550,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/MANGUERA GASOLINA X(1M).jpg",
-      "stock": 75,
+      "stock": 55,
       "available": true
     },
     {
@@ -2454,7 +2454,7 @@
       "price": 6400,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 12,
+      "stock": 10,
       "available": true
     },
     {
@@ -2464,7 +2464,7 @@
       "price": 5900,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 7,
+      "stock": 6,
       "available": true
     },
     {
@@ -2474,7 +2474,7 @@
       "price": 6400,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 14,
+      "stock": 12,
       "available": true
     },
     {
@@ -2484,7 +2484,7 @@
       "price": 4900,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 8,
+      "stock": 3,
       "available": true
     },
     {
@@ -2494,7 +2494,7 @@
       "price": 4900,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 10,
+      "stock": 9,
       "available": true
     },
     {
@@ -2504,7 +2504,7 @@
       "price": 5000,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 15,
+      "stock": 6,
       "available": true
     },
     {
@@ -2514,7 +2514,7 @@
       "price": 6300,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 15,
+      "stock": 6,
       "available": true
     },
     {
@@ -2524,7 +2524,7 @@
       "price": 4600,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 19,
+      "stock": 3,
       "available": true
     },
     {
@@ -2534,7 +2534,7 @@
       "price": 4800,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 8,
+      "stock": 7,
       "available": true
     },
     {
@@ -2544,7 +2544,7 @@
       "price": 5100,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 7,
+      "stock": 6,
       "available": true
     },
     {
@@ -2564,7 +2564,7 @@
       "price": 686,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/MICO ACELERADOR.png",
-      "stock": 70,
+      "stock": 64,
       "available": true
     },
     {
@@ -2574,7 +2574,7 @@
       "price": 686,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/MICO CLUTCH.jpg",
-      "stock": 313,
+      "stock": 299,
       "available": true
     },
     {
@@ -2584,7 +2584,7 @@
       "price": 80000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/MOTOR TOOL.png",
-      "stock": 2,
+      "stock": 1,
       "available": true
     },
     {
@@ -2651,20 +2651,20 @@
       "id": "265",
       "name": "NEUMATICO CENTAURO 250/17",
       "reference": "CA382",
-      "price": 9500,
+      "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/Centauro_250-17.png",
-      "stock": 86,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "266",
       "name": "NEUMATICO CENTAURO 300/17",
       "reference": "CA66",
-      "price": 8600,
+      "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/Centauro_300-17.png",
-      "stock": 300,
+      "stock": 123,
       "available": true
     },
     {
@@ -2674,7 +2674,7 @@
       "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/Centauro_300-18.png",
-      "stock": 285,
+      "stock": 12,
       "available": true
     },
     {
@@ -2684,8 +2684,8 @@
       "price": 12300,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/Centauro_410-17.png",
-      "stock": 95,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "269",
@@ -2724,7 +2724,7 @@
       "price": 46500,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/HINDUSTAN_750-16_TR13.png",
-      "stock": 15,
+      "stock": 8,
       "available": true
     },
     {
@@ -2734,8 +2734,8 @@
       "price": 47900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/HINDUSTAN_750-16_TR177A.png",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "274",
@@ -2744,8 +2744,8 @@
       "price": 25000,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/HINDUSTAN_FR-13_TR13.png",
-      "stock": 14,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "275",
@@ -2764,7 +2764,7 @@
       "price": 33600,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/HINDUSTAN_KR-15.png",
-      "stock": 9,
+      "stock": 11,
       "available": true
     },
     {
@@ -2774,8 +2774,8 @@
       "price": 35100,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/HINDUSTAN_KR-16.png",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "278",
@@ -2814,7 +2814,7 @@
       "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 250-17.webp",
-      "stock": 109,
+      "stock": 86,
       "available": true
     },
     {
@@ -2824,7 +2824,7 @@
       "price": 9700,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 250-18.webp",
-      "stock": 25,
+      "stock": 3,
       "available": true
     },
     {
@@ -2844,7 +2844,7 @@
       "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 275-300-17.webp",
-      "stock": 191,
+      "stock": 355,
       "available": true
     },
     {
@@ -2854,8 +2854,8 @@
       "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 275-300-18.webp",
-      "stock": 0,
-      "available": false
+      "stock": 350,
+      "available": true
     },
     {
       "id": "286",
@@ -2864,7 +2864,7 @@
       "price": 10300,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 300-19.webp",
-      "stock": 21,
+      "stock": 52,
       "available": true
     },
     {
@@ -2874,7 +2874,7 @@
       "price": 10500,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 300-21.webp",
-      "stock": 58,
+      "stock": 50,
       "available": true
     },
     {
@@ -2904,7 +2904,7 @@
       "price": 11800,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 400-8.webp",
-      "stock": 16,
+      "stock": 2,
       "available": true
     },
     {
@@ -2924,7 +2924,7 @@
       "price": 11500,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 410-18.webp",
-      "stock": 125,
+      "stock": 26,
       "available": true
     },
     {
@@ -2934,7 +2934,7 @@
       "price": 12400,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 452-12.webp",
-      "stock": 19,
+      "stock": 9,
       "available": true
     },
     {
@@ -2964,8 +2964,8 @@
       "price": 350,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/ORING ROJO V3.png",
-      "stock": 107,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "297",
@@ -2984,7 +2984,7 @@
       "price": 2800,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE # 110.png",
-      "stock": 184,
+      "stock": 82,
       "available": true
     },
     {
@@ -2994,7 +2994,7 @@
       "price": 4200,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE # 112.png",
-      "stock": 157,
+      "stock": 117,
       "available": true
     },
     {
@@ -3004,7 +3004,7 @@
       "price": 4800,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE # 114.png",
-      "stock": 101,
+      "stock": 17,
       "available": true
     },
     {
@@ -3024,7 +3024,7 @@
       "price": 15600,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE # 135.png",
-      "stock": 26,
+      "stock": 14,
       "available": true
     },
     {
@@ -3054,7 +3054,7 @@
       "price": 27200,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE # 145.png",
-      "stock": 15,
+      "stock": 6,
       "available": true
     },
     {
@@ -3064,7 +3064,7 @@
       "price": 4300,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE COLD PATCH (L 24).png",
-      "stock": 8,
+      "stock": 6,
       "available": true
     },
     {
@@ -3074,7 +3074,7 @@
       "price": 6000,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE COLD PATCH (M 48).png",
-      "stock": 1,
+      "stock": 6,
       "available": true
     },
     {
@@ -3084,8 +3084,8 @@
       "price": 300,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE 0 - 2 - 3.jpeg",
-      "stock": 48,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "309",
@@ -3094,7 +3094,7 @@
       "price": 400,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE 0 - 2 - 3.jpeg",
-      "stock": 1248,
+      "stock": 600,
       "available": true
     },
     {
@@ -3104,7 +3104,7 @@
       "price": 500,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE 0 - 2 - 3.jpeg",
-      "stock": 927,
+      "stock": 801,
       "available": true
     },
     {
@@ -3114,7 +3114,7 @@
       "price": 600,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE 0 - 2 - 3.jpeg",
-      "stock": 122,
+      "stock": 119,
       "available": true
     },
     {
@@ -3124,7 +3124,7 @@
       "price": 1100,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE ECONOMICO - # 6.png",
-      "stock": 111,
+      "stock": 104,
       "available": true
     },
     {
@@ -3134,7 +3134,7 @@
       "price": 1600,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE ECONOMICO - # 8.png",
-      "stock": 17,
+      "stock": 50,
       "available": true
     },
     {
@@ -3154,8 +3154,8 @@
       "price": 4124,
       "category": "Parches",
       "image": "",
-      "stock": 20,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "316",
@@ -3241,7 +3241,7 @@
       "id": "324",
       "name": "PARCHE RUBBER - # 6",
       "reference": "",
-      "price": 800,
+      "price": 1500,
       "category": "Parches",
       "image": "",
       "stock": 0,
@@ -3251,11 +3251,11 @@
       "id": "325",
       "name": "PARCHE RUBBER - # 8",
       "reference": "",
-      "price": 1400,
+      "price": 2000,
       "category": "Parches",
       "image": "",
-      "stock": 0,
-      "available": false
+      "stock": 70,
+      "available": true
     },
     {
       "id": "326",
@@ -3264,7 +3264,7 @@
       "price": 9500,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/PASTILLA DE FRENO EVOL CRYPTON 115.png",
-      "stock": 11,
+      "stock": 14,
       "available": true
     },
     {
@@ -3274,7 +3274,7 @@
       "price": 5100,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/PASTILLA DE FRENO EVOL PULSAR 135-180-FZ16-FZ2.0-FZ150.png",
-      "stock": 6,
+      "stock": 7,
       "available": true
     },
     {
@@ -3284,7 +3284,7 @@
       "price": 5800,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/PASTILLA DE FRENO EVOL SPLENDOR.png",
-      "stock": 9,
+      "stock": 10,
       "available": true
     },
     {
@@ -3324,7 +3324,7 @@
       "price": 4400,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/PASTILLA DE FRENO AKT110-NKD125-MRX150 NORTH PANTHR.png",
-      "stock": 5,
+      "stock": 15,
       "available": true
     },
     {
@@ -3344,8 +3344,8 @@
       "price": 54300,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE COLA VULK (N).png",
-      "stock": 0,
-      "available": false
+      "stock": 1,
+      "available": true
     },
     {
       "id": "335",
@@ -3354,7 +3354,7 @@
       "price": 45000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE RUBER VULK (1L).png",
-      "stock": 8,
+      "stock": 9,
       "available": true
     },
     {
@@ -3364,7 +3364,7 @@
       "price": 12000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE RUBER VULK (200ML).png",
-      "stock": 18,
+      "stock": 27,
       "available": true
     },
     {
@@ -3374,7 +3374,7 @@
       "price": 1200,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE TUBO.png",
-      "stock": 1,
+      "stock": 26,
       "available": true
     },
     {
@@ -3434,8 +3434,8 @@
       "price": 1200,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/PORTA FUSIBLE DELGADO.png",
-      "stock": 8,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "344",
@@ -3444,7 +3444,7 @@
       "price": 1800,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/PORTA FUSIBLE GRUESO.png",
-      "stock": 10,
+      "stock": 17,
       "available": true
     },
     {
@@ -3454,8 +3454,8 @@
       "price": 2600,
       "category": "Lujo y accesorios",
       "image": "./imagenes/repuestos/lujo-y-accesorios/PULPOS ANCHOS NEGROS 2 METROS.png",
-      "stock": 3,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "346",
@@ -3554,7 +3554,7 @@
       "price": 10000,
       "category": "Radios",
       "image": "./imagenes/repuestos/radios/RADIOS 9X160 NORTH PANTHR.png",
-      "stock": 10,
+      "stock": 9,
       "available": true
     },
     {
@@ -3634,7 +3634,7 @@
       "price": 3800,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/REPUESTO AGUJA.png",
-      "stock": 18,
+      "stock": 19,
       "available": true
     },
     {
@@ -3654,7 +3654,7 @@
       "price": 11200,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/RODILLO 5MM T-15-5.png",
-      "stock": 10,
+      "stock": 9,
       "available": true
     },
     {
@@ -3814,7 +3814,7 @@
       "price": 2100,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TACOS RUBBER MOTO.png",
-      "stock": 121,
+      "stock": 95,
       "available": true
     },
     {
@@ -3824,8 +3824,8 @@
       "price": 1671,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TACOS RUBBER VULK CARRO.png",
-      "stock": 12,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "383",
@@ -3834,7 +3834,7 @@
       "price": 1900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TACOS SELLOMATIC THUMBS.webp",
-      "stock": 24,
+      "stock": 64,
       "available": true
     },
     {
@@ -3874,8 +3874,8 @@
       "price": 1300,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TARRAJA CORTA.png",
-      "stock": 23,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "388",
@@ -3884,7 +3884,7 @@
       "price": 2600,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TARRAJA CRUCETA.png",
-      "stock": 21,
+      "stock": 20,
       "available": true
     },
     {
@@ -3894,7 +3894,7 @@
       "price": 2000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TARRAJA LARGA.png",
-      "stock": 9,
+      "stock": 5,
       "available": true
     },
     {
@@ -3954,7 +3954,7 @@
       "price": 2800,
       "category": "Tensores cadena",
       "image": "./imagenes/repuestos/tensores-cadena/TENSOR CADENA ECO DELUXE.png",
-      "stock": 27,
+      "stock": 25,
       "available": true
     },
     {
@@ -3994,7 +3994,7 @@
       "price": 2900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TIZA.png",
-      "stock": 9,
+      "stock": 15,
       "available": true
     },
     {
@@ -4034,7 +4034,7 @@
       "price": 16500,
       "category": "Lujo y accesorios",
       "image": "./imagenes/repuestos/lujo-y-accesorios/TORNILLO DE LUJO.png",
-      "stock": 5,
+      "stock": 4,
       "available": true
     },
     {
@@ -4114,7 +4114,7 @@
       "price": 572,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/UNION CADENA 420H.png",
-      "stock": 68,
+      "stock": 65,
       "available": true
     },
     {
@@ -4124,7 +4124,7 @@
       "price": 572,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/UNION CADENA 428H.png",
-      "stock": 54,
+      "stock": 51,
       "available": true
     },
     {
@@ -4144,7 +4144,7 @@
       "price": 800,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/UNION CADENA 520H.png",
-      "stock": 56,
+      "stock": 53,
       "available": true
     },
     {
@@ -4164,7 +4164,7 @@
       "price": 2500,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA CROMADA CURVA.png",
-      "stock": 78,
+      "stock": 70,
       "available": true
     },
     {
@@ -4174,7 +4174,7 @@
       "price": 2500,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA CROMADA RECTA V-5 (L).png",
-      "stock": 142,
+      "stock": 100,
       "available": true
     },
     {
@@ -4184,7 +4184,7 @@
       "price": 5000,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA ORING (V3-206 S).png",
-      "stock": 55,
+      "stock": 57,
       "available": true
     },
     {
@@ -4194,7 +4194,7 @@
       "price": 5300,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA ORING VA-204 (CORTA).png",
-      "stock": 30,
+      "stock": 25,
       "available": true
     },
     {
@@ -4204,7 +4204,7 @@
       "price": 4000,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA PVR-50 (MOTO ELECTRICA) MN.png",
-      "stock": 20,
+      "stock": 16,
       "available": true
     },
     {
@@ -4234,7 +4234,7 @@
       "price": 600,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR 413.png",
-      "stock": 507,
+      "stock": 589,
       "available": true
     },
     {
@@ -4244,7 +4244,7 @@
       "price": 9300,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR 618-A.png",
-      "stock": 4,
+      "stock": 2,
       "available": true
     },
     {
@@ -4254,7 +4254,7 @@
       "price": 10000,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR-218A.png",
-      "stock": 4,
+      "stock": 2,
       "available": true
     },
     {
@@ -4264,7 +4264,7 @@
       "price": 2900,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR-411  PATINETA.png",
-      "stock": 20,
+      "stock": 12,
       "available": true
     },
     {
@@ -4284,7 +4284,7 @@
       "price": 1000,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR415.png",
-      "stock": 22,
+      "stock": 23,
       "available": true
     },
     {
@@ -4314,8 +4314,8 @@
       "price": 2500,
       "category": "Frenos",
       "image": "",
-      "stock": 0,
-      "available": false
+      "stock": 8,
+      "available": true
     },
     {
       "id": "432",
@@ -4344,7 +4344,7 @@
       "price": 2400,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/VARILLA FRENO FZ 16.png",
-      "stock": 8,
+      "stock": 7,
       "available": true
     },
     {
@@ -4354,7 +4354,7 @@
       "price": 2200,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/VARILLA FRENO LIBERO 125.png",
-      "stock": 3,
+      "stock": 5,
       "available": true
     },
     {
@@ -4376,6 +4376,486 @@
       "image": "./imagenes/repuestos/herramientas-y-equipos/VULCANIZADORA SK200.png",
       "stock": 0,
       "available": false
+    },
+    {
+      "name": "ACEITE 20W-50 MINERAL SPORT - THUNDER 1L SJ",
+      "reference": "",
+      "price": 225300,
+      "category": "Aceites y lubricantes",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "438"
+    },
+    {
+      "name": "ARRASTRE CHOHO HONDA C100 WAVE2 / WAVE110 38T/14T + 428H-114",
+      "reference": "1113",
+      "price": 75700,
+      "category": "Kit y set de arrastres",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "439"
+    },
+    {
+      "name": "BALINERA EVOL 6201",
+      "reference": "2059",
+      "price": 2900,
+      "category": "Rodamientos",
+      "image": "",
+      "stock": 40,
+      "available": true,
+      "id": "440"
+    },
+    {
+      "name": "CADENA 420-114L",
+      "reference": "",
+      "price": 28600,
+      "category": "Bujes y cadenas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "441"
+    },
+    {
+      "name": "CADENA CORAZA 428H-132",
+      "reference": "8408",
+      "price": 19300,
+      "category": "Bujes y cadenas",
+      "image": "",
+      "stock": 20,
+      "available": true,
+      "id": "442"
+    },
+    {
+      "name": "CRUCETA ECONOMICA CENTAURO",
+      "reference": "",
+      "price": 32900,
+      "category": "Repuestos",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "443"
+    },
+    {
+      "name": "LLANTA 275/17 TT KONTROL",
+      "reference": "",
+      "price": 82571,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "444"
+    },
+    {
+      "name": "LLANTA 275/18 TT KONTROL",
+      "reference": "",
+      "price": 84714,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "445"
+    },
+    {
+      "name": "LLANTA 300/17 TT KONTROL",
+      "reference": "",
+      "price": 86429,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "446"
+    },
+    {
+      "name": "LLANTA 300/18 TT KONYTOL",
+      "reference": "",
+      "price": 90000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "447"
+    },
+    {
+      "name": "LLANTA 300/18 TT WANDA",
+      "reference": "",
+      "price": 98143,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "448"
+    },
+    {
+      "name": "LLANTA 350/16 KW111",
+      "reference": "",
+      "price": 107561,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "449"
+    },
+    {
+      "name": "LLANTA 400/8 TT KW109",
+      "reference": "",
+      "price": 92857,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "450"
+    },
+    {
+      "name": "LLANTA 80/100-14",
+      "reference": "",
+      "price": 82400,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "451"
+    },
+    {
+      "name": "LLANTA 90/90-19 MR923 TT QUEEN",
+      "reference": "001QUEEN",
+      "price": 106000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "452"
+    },
+    {
+      "name": "LLANTA CENTAURO 120/70-12 TL DS-03 6PR",
+      "reference": "CA1330",
+      "price": 108600,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "453"
+    },
+    {
+      "name": "LLANTA CENTAURO 130/70-12 TL DS-03 6PR",
+      "reference": "CA1331",
+      "price": 112900,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "454"
+    },
+    {
+      "name": "LLANTA CENTAURO 250-17 TL DS-09B",
+      "reference": "LLA104",
+      "price": 71450,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "455"
+    },
+    {
+      "name": "LLANTA CENTAURO 275/17 TT",
+      "reference": "DS-05",
+      "price": 74300,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "456"
+    },
+    {
+      "name": "LLANTA CENTAURO 300/17 TT",
+      "reference": "CA591",
+      "price": 82900,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "457"
+    },
+    {
+      "name": "LLANTA CENTAURO 300-17 TL DS-45-03",
+      "reference": "CA1237",
+      "price": 96800,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "458"
+    },
+    {
+      "name": "LLANTA CENTAURO 300-18 TL DS-45 6PR",
+      "reference": "CA1336",
+      "price": 97800,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "459"
+    },
+    {
+      "name": "LLANTA CENTAURO 400/8 TL DS-152Z",
+      "reference": "CA1485",
+      "price": 90700,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "460"
+    },
+    {
+      "name": "LLANTA CENTAURO 90/90-17 6PR TL DS-05",
+      "reference": "CA1232",
+      "price": 108600,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "461"
+    },
+    {
+      "name": "LLANTA DMJ 275-17 TL PISTERA",
+      "reference": "CA1357",
+      "price": 84400,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "462"
+    },
+    {
+      "name": "LLANTA DMJ 275-18 TL LAGARTO",
+      "reference": "CA1358",
+      "price": 87200,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "463"
+    },
+    {
+      "name": "LLANTA KENDA 300/12",
+      "reference": "LLN3510",
+      "price": 98000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "464"
+    },
+    {
+      "name": "LLANTA KONTROL 110/80-18 TT TACHE",
+      "reference": "",
+      "price": 119500,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "465"
+    },
+    {
+      "name": "LLANTA KONTROL 110/90-17 TACO",
+      "reference": "413893",
+      "price": 143000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "466"
+    },
+    {
+      "name": "LLANTA KONTROL 130/70-17 TL KNT198",
+      "reference": "222471",
+      "price": 152400,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "467"
+    },
+    {
+      "name": "LLANTA KONTROL 300/18 TT /NKD125",
+      "reference": "",
+      "price": 97000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "468"
+    },
+    {
+      "name": "LLANTA KONTROL 90/90-19 TACO",
+      "reference": "413909",
+      "price": 108600,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "469"
+    },
+    {
+      "name": "LLANTA KONTROL 90/90-19 TT",
+      "reference": "",
+      "price": 92000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "470"
+    },
+    {
+      "name": "LLANTA KONTROL TL 140/70-17",
+      "reference": "071543",
+      "price": 189700,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "471"
+    },
+    {
+      "name": "LLANTA KONTROL300/18 TL",
+      "reference": "",
+      "price": 111600,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "472"
+    },
+    {
+      "name": "LLANTA NAYASA 250/17 TL BASILISK",
+      "reference": "NYS20495",
+      "price": 82800,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "473"
+    },
+    {
+      "name": "LLANTA NAYASA 90/90-18 TL VIPER",
+      "reference": "NYS4928",
+      "price": 110000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 1,
+      "available": true,
+      "id": "474"
+    },
+    {
+      "name": "LLANTA NAYASA TL 275/17 BASILISK",
+      "reference": "NYS20203",
+      "price": 89800,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "475"
+    },
+    {
+      "name": "LLANTA PANTHER 100/90-17 TL TIPO PIRELLI MT 60",
+      "reference": "GEO329",
+      "price": 130000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 1,
+      "available": true,
+      "id": "476"
+    },
+    {
+      "name": "LLANTA PANTHER 110/80-17 TL LAGARTO",
+      "reference": "GEO052",
+      "price": 118400,
+      "category": "Llantas",
+      "image": "",
+      "stock": 2,
+      "available": true,
+      "id": "477"
+    },
+    {
+      "name": "LLANTA PANTHER 275/17 TL MORITA",
+      "reference": "GEO031",
+      "price": 64100,
+      "category": "Llantas",
+      "image": "",
+      "stock": 4,
+      "available": true,
+      "id": "478"
+    },
+    {
+      "name": "LLANTA PANTHER 275/18 TL MORITA",
+      "reference": "GEO032",
+      "price": 71900,
+      "category": "Llantas",
+      "image": "",
+      "stock": 2,
+      "available": true,
+      "id": "479"
+    },
+    {
+      "name": "LLANTA PANTHER 275/18 TL TIPO MICHELLIN",
+      "reference": "GEO679",
+      "price": 68600,
+      "category": "Llantas",
+      "image": "",
+      "stock": 3,
+      "available": true,
+      "id": "480"
+    },
+    {
+      "name": "LLANTA QUEEN 110/80-18 TL LAGARTO",
+      "reference": "",
+      "price": 175500,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "481"
+    },
+    {
+      "name": "LLANTA QUEEN 250/18 TT",
+      "reference": "",
+      "price": 81600,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "482"
+    },
+    {
+      "name": "LLANTA QUEEN 300/17 TT TRIAL",
+      "reference": "",
+      "price": 87000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "483"
+    },
+    {
+      "name": "LLANTA QUEEN 90/90-18",
+      "reference": "",
+      "price": 113400,
+      "category": "Llantas",
+      "image": "",
+      "stock": 0,
+      "available": false,
+      "id": "484"
+    },
+    {
+      "name": "PASTILLA DE FRENO EVOL AKT 110",
+      "reference": "P018",
+      "price": 5100,
+      "category": "Frenos",
+      "image": "",
+      "stock": 15,
+      "available": true,
+      "id": "485"
     }
   ]
 }
