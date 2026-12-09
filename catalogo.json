@@ -4274,8 +4274,8 @@
       "price": 9300,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR 618-A.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "425",
