@@ -64,8 +64,8 @@
       "price": 33500,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE MOBIL 4T - 20W-50-O+++- UND 1.png",
-      "stock": 12,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "6",
@@ -74,8 +74,8 @@
       "price": 24500,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE MOBIL 4T 20W-50-R++-UND.png",
-      "available": true,
-      "stock": 12
+      "available": false,
+      "stock": 0
     },
     {
       "id": "7",
