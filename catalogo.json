@@ -294,8 +294,8 @@
       "price": 10900,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA C70-BEST-AX4-VIVA R EVOLUTION.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "28",
@@ -754,8 +754,8 @@
       "price": 23200,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENA 428H-132 DORADA NORTH PANTHER.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "74",
@@ -1984,8 +1984,8 @@
       "price": 2500,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/KIT TORNILLOS SPORCKET AKT NKD NORTH PANTHR.png",
-      "stock": 1,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "197",
@@ -2154,8 +2154,8 @@
       "price": 107200,
       "category": "Llantas",
       "image": "./imagenes/llantas/LLANTA PANTHER 130-70-12 TL PISTERA  GEO017.png",
-      "stock": 3,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "214",
@@ -2924,8 +2924,8 @@
       "price": 11800,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 400-8.webp",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "291",
@@ -4753,8 +4753,8 @@
       "price": 110000,
       "category": "Llantas",
       "image": "./imagenes/llantas/LLANTA NAYASA 90-90-18 TL VIPER.png",
-      "stock": 1,
-      "available": true,
+      "stock": 0,
+      "available": false,
       "id": "474"
     },
     {
@@ -4856,6 +4856,16 @@
       "stock": 0,
       "available": false,
       "id": "484"
+    },
+    {
+      "id": "486",
+      "name": "CAUCHO VULCANIZANTE EXTRA",
+      "reference": "CV123",
+      "price": 35000,
+      "category": "Insumos",
+      "image": "",
+      "stock": 10,
+      "available": true
     }
   ]
 }
