@@ -1694,8 +1694,8 @@
       "price": 6800,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "168",
