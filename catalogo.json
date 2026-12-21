@@ -20,7 +20,7 @@
     {
       "id": "1",
       "name": "ACEITE 20W-50 / 5000",
-      "reference": "",
+      "reference": "PAL-0001",
       "price": 28800,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE 20W50 5000.png",
@@ -30,7 +30,7 @@
     {
       "id": "2",
       "name": "ACEITE 20W-50 / 5100",
-      "reference": "",
+      "reference": "PAL-0002",
       "price": 373300,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE 20W50 -5100.png",
@@ -40,7 +40,7 @@
     {
       "id": "3",
       "name": "ACEITE 20W-50 3000",
-      "reference": "",
+      "reference": "PAL-0003",
       "price": 28900,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE 20W-50 3000.png",
@@ -50,7 +50,7 @@
     {
       "id": "4",
       "name": "ACEITE BARRAS",
-      "reference": "",
+      "reference": "PAL-0004",
       "price": 5800,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE BARRAS.png",
@@ -90,7 +90,7 @@
     {
       "id": "8",
       "name": "AMORTIGUADOR BOXER PLATINA",
-      "reference": "",
+      "reference": "PAL-0005",
       "price": 92200,
       "category": "Amortiguación y suspensión",
       "image": "./imagenes/repuestos/repuestos/AMORTIGUADOR BOXER PLATINA.png",
@@ -530,7 +530,7 @@
     {
       "id": "51",
       "name": "BOMBILLO DIRECCIONAL LED STROBER",
-      "reference": "",
+      "reference": "PAL-0006",
       "price": 4900,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/BOMBILLO DIRECCIONAL LED STROBER.png",
@@ -580,7 +580,7 @@
     {
       "id": "56",
       "name": "BOMBILLO TRICETA HALOGENO",
-      "reference": "",
+      "reference": "PAL-0007",
       "price": 3000,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/BOMBILLO TRICETA HALOGENO.png",
@@ -600,7 +600,7 @@
     {
       "id": "58",
       "name": "BUJE CATALINA ECO DELUXE",
-      "reference": "",
+      "reference": "PAL-0008",
       "price": 4000,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/BUJE CATALINA ECO DELUXE.png",
@@ -660,7 +660,7 @@
     {
       "id": "64",
       "name": "BUJE TIJERA AKT-125 SPORT",
-      "reference": "",
+      "reference": "PAL-0009",
       "price": 4000,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/BUJE TIJERA AKT-125 SPORT.png",
@@ -740,7 +740,7 @@
     {
       "id": "72",
       "name": "CADENA 420H-124",
-      "reference": "",
+      "reference": "PAL-0010",
       "price": 22200,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENA 420H-124.png",
@@ -810,7 +810,7 @@
     {
       "id": "78",
       "name": "CADENILLA CB110 25H-88L",
-      "reference": "",
+      "reference": "PAL-0011",
       "price": 13500,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENILLA CB110 25H-88L.png",
@@ -820,7 +820,7 @@
     {
       "id": "79",
       "name": "CADENILLA ECO DELUXE 25H-88L",
-      "reference": "",
+      "reference": "PAL-0012",
       "price": 8200,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/CADENILLA ECO DELUXE 25H-88L.png",
@@ -830,7 +830,7 @@
     {
       "id": "80",
       "name": "CALIBRADOR 150 LB HEXAGONAL USA",
-      "reference": "",
+      "reference": "PAL-0013",
       "price": 42900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CALIBRADOR 150 LB HEXAGONAL USA.png",
@@ -840,7 +840,7 @@
     {
       "id": "81",
       "name": "CALIBRADOR 150 LB USA E",
-      "reference": "",
+      "reference": "PAL-0014",
       "price": 42900,
       "category": "Insumos",
       "image": "",
@@ -860,7 +860,7 @@
     {
       "id": "83",
       "name": "CALIBRADOR RECTO LARGO 150 PSI (CENTAURO)",
-      "reference": "",
+      "reference": "PAL-0015",
       "price": 27900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CALIBRADOR RECTO LARGO 150 PSI (CENTAURO).png",
@@ -910,7 +910,7 @@
     {
       "id": "88",
       "name": "CAPUCHON BUJIA ROJO DR IP2",
-      "reference": "",
+      "reference": "PAL-0016",
       "price": 2000,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/CAPUCHON BUJIA ROJO DR IP2.png",
@@ -940,7 +940,7 @@
     {
       "id": "91",
       "name": "CAUCHO CAMPANA AKT EVO / GN 125/GS125",
-      "reference": "",
+      "reference": "PAL-0017",
       "price": 5400,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA AKT EVO  GN 125GS125.png",
@@ -950,7 +950,7 @@
     {
       "id": "92",
       "name": "CAUCHO CAMPANA AX/FR / BEST/ VIVAX EN ESTRELLA",
-      "reference": "",
+      "reference": "PAL-0018",
       "price": 5000,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA AXFR  BEST VIVAX EN ESTRELLA.png",
@@ -970,7 +970,7 @@
     {
       "id": "94",
       "name": "CAUCHO CAMPANA BOXER CT 100/PLATINO/DISCOVERY 100",
-      "reference": "",
+      "reference": "PAL-0019",
       "price": 3600,
       "category": "Cauchos campana",
       "image": "./imagenes/repuestos/cauchos-campana/CAUCHO CAMPANA BOXER CT 100PLATINODISCOVERY 100.png",
@@ -1040,7 +1040,7 @@
     {
       "id": "101",
       "name": "CAUCHO LONA 1kg",
-      "reference": "",
+      "reference": "PAL-0020",
       "price": 79900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CAUCHO LONA 1KG.png",
@@ -1050,7 +1050,7 @@
     {
       "id": "102",
       "name": "CAUCHO TR-500",
-      "reference": "",
+      "reference": "PAL-0021",
       "price": 360,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/insumos/CAUCHO TR-500.png",
@@ -1060,7 +1060,7 @@
     {
       "id": "103",
       "name": "CAUCHO VULCANIZANTE ECONOMICO",
-      "reference": "",
+      "reference": "PAL-0022",
       "price": 13000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CAUCHO VULCANIZANTE ECONOMICO.png",
@@ -1070,7 +1070,7 @@
     {
       "id": "104",
       "name": "CAUCHO VULCANIZANTE VIPAL",
-      "reference": "",
+      "reference": "PAL-0023",
       "price": 57900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CAUCHO VULCANIZANTE VIPAL.png",
@@ -1090,7 +1090,7 @@
     {
       "id": "106",
       "name": "CUCHILLA CORTE CUADRADO C.3",
-      "reference": "",
+      "reference": "PAL-0024",
       "price": 3600,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CUCHILLA CORTE CUADRADO C.3.png",
@@ -1100,7 +1100,7 @@
     {
       "id": "107",
       "name": "CUNA DIR AKT125/TTR150/XM180",
-      "reference": "",
+      "reference": "PAL-0025",
       "price": 17400,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/CUNA DIR AKT125TTR150XM180.png",
@@ -1180,7 +1180,7 @@
     {
       "id": "115",
       "name": "EJE TRASERO AX100",
-      "reference": "",
+      "reference": "PAL-0026",
       "price": 6900,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/EJE TRASERO AX100.png",
@@ -1190,7 +1190,7 @@
     {
       "id": "116",
       "name": "EJE TRASERO ECO DLX",
-      "reference": "",
+      "reference": "PAL-0027",
       "price": 5800,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/EJE TRASERO ECO DLX.png",
@@ -1200,7 +1200,7 @@
     {
       "id": "117",
       "name": "EJE TRASERO RX100/115",
-      "reference": "",
+      "reference": "PAL-0028",
       "price": 5200,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/bujes-y-cadenas/EJE TRASERO RX100-115.png",
@@ -1210,7 +1210,7 @@
     {
       "id": "118",
       "name": "EMPAQUE PITORRO",
-      "reference": "",
+      "reference": "PAL-0029",
       "price": 720,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/insumos/EMPAQUE PITORRO.png",
@@ -1250,7 +1250,7 @@
     {
       "id": "122",
       "name": "ESPEJO CB 110/AKT NKD",
-      "reference": "",
+      "reference": "PAL-0030",
       "price": 9200,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO CB 110-AKT NKD.png",
@@ -1270,7 +1270,7 @@
     {
       "id": "124",
       "name": "ESPEJO PULSAR NS YAMATECH",
-      "reference": "",
+      "reference": "PAL-0031",
       "price": 10800,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO PULSAR NS YAMATECH.png",
@@ -1320,7 +1320,7 @@
     {
       "id": "129",
       "name": "FILTRO DE ACEITE CRYPTON 115/ YBR250/YZF/R-15/XTZ 125-250",
-      "reference": "",
+      "reference": "PAL-0032",
       "price": 3600,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/FILTRO DE ACEITE CRYPTON 115-YBR250-YZF-R-15-XTXZ 125-250.png",
@@ -1370,7 +1370,7 @@
     {
       "id": "134",
       "name": "FUSIBLE MINI 10A",
-      "reference": "",
+      "reference": "PAL-0033",
       "price": 180,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE MINI 10A.png",
@@ -1380,7 +1380,7 @@
     {
       "id": "135",
       "name": "FUSIBLE MINI 15A",
-      "reference": "",
+      "reference": "PAL-0034",
       "price": 180,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE MINI 15A.png",
@@ -1400,7 +1400,7 @@
     {
       "id": "137",
       "name": "FUSIBLES X100 10AMP (CUADRADO)",
-      "reference": "",
+      "reference": "PAL-0035",
       "price": 14300,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE X100 10AMP(CUADRADO).png",
@@ -1410,7 +1410,7 @@
     {
       "id": "138",
       "name": "FUSIBLES X100 15AMP (CUADRADO)",
-      "reference": "",
+      "reference": "PAL-0036",
       "price": 13800,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE X100 15AMP (CUADRARO).png",
@@ -1420,7 +1420,7 @@
     {
       "id": "139",
       "name": "FUSIBLES X100 20AMP (CUADRADO)",
-      "reference": "",
+      "reference": "PAL-0037",
       "price": 13800,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLES X100 20AMP (CUADRADO).png",
@@ -1430,7 +1430,7 @@
     {
       "id": "140",
       "name": "FUSIBLES X100 25AMP (CUADRADO)",
-      "reference": "",
+      "reference": "PAL-0038",
       "price": 13800,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/FUSIBLE X100 25AMP (CUADRARO).png",
@@ -1440,7 +1440,7 @@
     {
       "id": "142",
       "name": "GATO CENTRAL BOXER CT",
-      "reference": "",
+      "reference": "PAL-0039",
       "price": 71500,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/GATO CENTRAL BOXER CT.png",
@@ -1450,7 +1450,7 @@
     {
       "id": "143",
       "name": "GATO ZORRA 2TON ESTUCHE",
-      "reference": "",
+      "reference": "PAL-0040",
       "price": 174400,
       "category": "Herramientas y equipos",
       "image": "./imagenes/repuestos/herramientas-y-equipos/GATO ZORRA 2TON ESTUCHE.png",
@@ -1470,7 +1470,7 @@
     {
       "id": "145",
       "name": "GUAYA ACELERADOR 1,5 METROS H",
-      "reference": "",
+      "reference": "PAL-0041",
       "price": 700,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR 1,5 METROS H.png",
@@ -1480,7 +1480,7 @@
     {
       "id": "146",
       "name": "GUAYA ACELERADOR 3 METROS",
-      "reference": "",
+      "reference": "PAL-0042",
       "price": 1200,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR 3 METROS.png",
@@ -1490,7 +1490,7 @@
     {
       "id": "147",
       "name": "GUAYA ACELERADOR AKT 110 NV 2012-2017",
-      "reference": "",
+      "reference": "PAL-0043",
       "price": 5300,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1500,7 +1500,7 @@
     {
       "id": "148",
       "name": "GUAYA ACELERADOR AKT 125 SL/NKD",
-      "reference": "",
+      "reference": "PAL-0044",
       "price": 3400,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1510,7 +1510,7 @@
     {
       "id": "149",
       "name": "GUAYA ACELERADOR BAJAJ BOXER 100 TEC/BOXER 100 BM",
-      "reference": "",
+      "reference": "PAL-0045",
       "price": 8000,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1530,7 +1530,7 @@
     {
       "id": "151",
       "name": "GUAYA ACELERADOR DISCOVERY 125 ST",
-      "reference": "",
+      "reference": "PAL-0046",
       "price": 4200,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1550,7 +1550,7 @@
     {
       "id": "153",
       "name": "GUAYA ACELERADOR HONDA CB110",
-      "reference": "",
+      "reference": "PAL-0047",
       "price": 10800,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1560,7 +1560,7 @@
     {
       "id": "154",
       "name": "GUAYA ACELERADOR HONDA ECO 100 DELUX",
-      "reference": "",
+      "reference": "PAL-0048",
       "price": 6400,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1570,7 +1570,7 @@
     {
       "id": "155",
       "name": "GUAYA ACELERADOR KYMCO AGILITY 125 RS",
-      "reference": "",
+      "reference": "PAL-0049",
       "price": 10500,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1580,7 +1580,7 @@
     {
       "id": "156",
       "name": "GUAYA ACELERADOR SUZUKI AX 100",
-      "reference": "",
+      "reference": "PAL-0050",
       "price": 8000,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1590,7 +1590,7 @@
     {
       "id": "157",
       "name": "GUAYA ACELERADOR SUZUKI VIVAX 115",
-      "reference": "",
+      "reference": "PAL-0051",
       "price": 5900,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1610,7 +1610,7 @@
     {
       "id": "159",
       "name": "GUAYA ACELERADOR WAVE 110",
-      "reference": "",
+      "reference": "PAL-0052",
       "price": 5900,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1620,7 +1620,7 @@
     {
       "id": "160",
       "name": "GUAYA ACELERADOR YAMAHA CRYPTON 115 FI 2017",
-      "reference": "",
+      "reference": "PAL-0053",
       "price": 8500,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
@@ -1630,7 +1630,7 @@
     {
       "id": "161",
       "name": "GUAYA CLUTCH 3 METROS",
-      "reference": "",
+      "reference": "PAL-0054",
       "price": 1050,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH 3 METROS.png",
@@ -1640,7 +1640,7 @@
     {
       "id": "162",
       "name": "GUAYA CLUTCH AKT 125/NKD 111.5 CM LARGA",
-      "reference": "",
+      "reference": "PAL-0055",
       "price": 6800,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
@@ -1660,7 +1660,7 @@
     {
       "id": "164",
       "name": "GUAYA CLUTCH BAJAJ BOXER 100 CT",
-      "reference": "",
+      "reference": "PAL-0056",
       "price": 7500,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
@@ -1680,7 +1680,7 @@
     {
       "id": "166",
       "name": "GUAYA CLUTCH CB 110",
-      "reference": "",
+      "reference": "PAL-0057",
       "price": 6900,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
@@ -1690,7 +1690,7 @@
     {
       "id": "167",
       "name": "GUAYA CLUTCH HONDA ECO 100 DELUX",
-      "reference": "",
+      "reference": "PAL-0058",
       "price": 6800,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
@@ -1720,7 +1720,7 @@
     {
       "id": "170",
       "name": "GUAYA FRENO BAJAJ DEL BOXER 100 TEC/ BOXER CT",
-      "reference": "",
+      "reference": "PAL-0059",
       "price": 7700,
       "category": "Guaya freno",
       "image": "./imagenes/repuestos/guaya-freno/GUAYA FRENO.png",
@@ -1730,7 +1730,7 @@
     {
       "id": "171",
       "name": "GUAYA FRENO DELANTERO AKT 125/NKD",
-      "reference": "",
+      "reference": "PAL-0060",
       "price": 8500,
       "category": "Guaya freno",
       "image": "./imagenes/repuestos/guaya-freno/GUAYA FRENO.png",
@@ -1740,7 +1740,7 @@
     {
       "id": "172",
       "name": "GUAYA FRENO HONDA DEL CB110",
-      "reference": "",
+      "reference": "PAL-0061",
       "price": 7900,
       "category": "Guaya freno",
       "image": "./imagenes/repuestos/guaya-freno/GUAYA FRENO.png",
@@ -1760,7 +1760,7 @@
     {
       "id": "174",
       "name": "GUSANILLO CARRO",
-      "reference": "",
+      "reference": "PAL-0062",
       "price": 186,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/GUSANILLO CARRO.png",
@@ -1770,7 +1770,7 @@
     {
       "id": "175",
       "name": "IMPERMEABLE XL",
-      "reference": "",
+      "reference": "PAL-0063",
       "price": 5500,
       "category": "Lujo y accesorios",
       "image": "./imagenes/repuestos/lujo-y-accesorios/IMPERMEABLE XL.png",
@@ -1790,7 +1790,7 @@
     {
       "id": "177",
       "name": "INFLALLANTAS LARGO HEMBRA (35 CM) QUALITY",
-      "reference": "",
+      "reference": "PAL-0064",
       "price": 35800,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/INFLALLANTAS LARGO HEMBRA (35 CM) QUALITY.png",
@@ -1800,7 +1800,7 @@
     {
       "id": "178",
       "name": "KIT ARRASTRE ACERADO AKT125 SL-NKD 38T+15T 428H-124L NORTH PANTHR",
-      "reference": "",
+      "reference": "PAL-0065",
       "price": 42900,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE ACERADO.png",
@@ -1870,7 +1870,7 @@
     {
       "id": "185",
       "name": "KIT ARRASTRE CHOHO AKT110/125 FLEX/VICTORY ONE",
-      "reference": "",
+      "reference": "PAL-0066",
       "price": 96100,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE CHOHO.png",
@@ -1900,7 +1900,7 @@
     {
       "id": "188",
       "name": "KIT ARRASTRE CHOHO HONDA ECODELUX 44T/14T + 420H-110",
-      "reference": "",
+      "reference": "PAL-0067",
       "price": 80400,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE CHOHO.png",
@@ -1910,7 +1910,7 @@
     {
       "id": "189",
       "name": "KIT ARRASTRE CHOHO SUZUKI BEST-VIVAX-VIVA R- 35T/14T + 428H-120",
-      "reference": "",
+      "reference": "PAL-0068",
       "price": 81300,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE CHOHO.png",
@@ -1920,7 +1920,7 @@
     {
       "id": "190",
       "name": "KIT ARRASTRE CHOHO YAMAHA CRYPTON 115 41T/15T + 420H-110",
-      "reference": "",
+      "reference": "PAL-0069",
       "price": 82750,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE CHOHO.png",
@@ -1930,7 +1930,7 @@
     {
       "id": "191",
       "name": "KIT ARRASTRE CHOHO YAMAHA XTZ 125",
-      "reference": "",
+      "reference": "PAL-0070",
       "price": 115200,
       "category": "Kit y set de arrastres",
       "image": "./imagenes/repuestos/kit-y-set-de-arrastres/KIT ARRASTRE CHOHO.png",
@@ -1940,7 +1940,7 @@
     {
       "id": "192",
       "name": "KIT ARRASTRE DR HONDA ECODELUX/NXG - CADENA DORADA",
-      "reference": "",
+      "reference": "PAL-0071",
       "price": 56600,
       "category": "Kit y set de arrastres",
       "image": "",
@@ -1980,7 +1980,7 @@
     {
       "id": "196",
       "name": "KIT TORNILLO SPORCKET AKT NKD NORTH PANTHR",
-      "reference": "",
+      "reference": "PAL-0072",
       "price": 2500,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/KIT TORNILLOS SPORCKET AKT NKD NORTH PANTHR.png",
@@ -2010,7 +2010,7 @@
     {
       "id": "199",
       "name": "KIT TORNILLOS SPROCKET BAJAJ BOXER CT",
-      "reference": "",
+      "reference": "PAL-0073",
       "price": 2500,
       "category": "Bujes y cadenas",
       "image": "./imagenes/repuestos/repuestos/KIT TORNILLOS SPROCKET BAJAJ BOXER CT.png",
@@ -2020,7 +2020,7 @@
     {
       "id": "200",
       "name": "LIQUIDO PARA FRENOS DOT 4 / 120CC",
-      "reference": "",
+      "reference": "PAL-0074",
       "price": 4200,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/LIQUIDO PARA FRENOS DOT 4 120CC.png",
@@ -2480,7 +2480,7 @@
     {
       "id": "246",
       "name": "MANIGUETA CLUT CH BOXER/PLATINO/DISCOVERY100",
-      "reference": "",
+      "reference": "PAL-0075",
       "price": 5900,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
@@ -2500,7 +2500,7 @@
     {
       "id": "248",
       "name": "MANIGUETA CLUTCH AKT125 SPORT/NKD/SL",
-      "reference": "",
+      "reference": "PAL-0076",
       "price": 4900,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
@@ -2510,7 +2510,7 @@
     {
       "id": "249",
       "name": "MANIGUETA CLUTCH ECO/SPLENDOR/CD100",
-      "reference": "",
+      "reference": "PAL-0077",
       "price": 4900,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
@@ -2520,7 +2520,7 @@
     {
       "id": "250",
       "name": "MANIGUETA FRENO AKTSL/NKD/SPORT",
-      "reference": "",
+      "reference": "PAL-0078",
       "price": 5000,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
@@ -2530,7 +2530,7 @@
     {
       "id": "251",
       "name": "MANIGUETA FRENO BOXER CT/PLATINO/",
-      "reference": "",
+      "reference": "PAL-0079",
       "price": 6300,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
@@ -2540,7 +2540,7 @@
     {
       "id": "252",
       "name": "MANIGUETA FRENO CB110/CBF125/CBF150",
-      "reference": "",
+      "reference": "PAL-0080",
       "price": 4600,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
@@ -2550,7 +2550,7 @@
     {
       "id": "253",
       "name": "MANIGUETA FRENO ECO DELUXE/SPLENDOR/",
-      "reference": "",
+      "reference": "PAL-0081",
       "price": 4800,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
@@ -2600,7 +2600,7 @@
     {
       "id": "258",
       "name": "MOTOR TOOL",
-      "reference": "",
+      "reference": "PAL-0082",
       "price": 80000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/MOTOR TOOL.png",
@@ -2630,7 +2630,7 @@
     {
       "id": "261",
       "name": "NEUMATICO AXCEL 300/18",
-      "reference": "",
+      "reference": "PAL-0083",
       "price": 9300,
       "category": "Neumáticos",
       "image": "",
@@ -2960,7 +2960,7 @@
     {
       "id": "294",
       "name": "NEUMATICO TIREFIX 300/17",
-      "reference": "",
+      "reference": "PAL-0084",
       "price": 9300,
       "category": "Neumáticos",
       "image": "",
@@ -3030,7 +3030,7 @@
     {
       "id": "301",
       "name": "PARCHE # 125",
-      "reference": "",
+      "reference": "PAL-0085",
       "price": 14000,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE # 125.png",
@@ -3050,7 +3050,7 @@
     {
       "id": "303",
       "name": "PARCHE # 140",
-      "reference": "",
+      "reference": "PAL-0086",
       "price": 17900,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE # 140.png",
@@ -3060,7 +3060,7 @@
     {
       "id": "304",
       "name": "PARCHE # 142",
-      "reference": "",
+      "reference": "PAL-0087",
       "price": 25000,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE # 142.png",
@@ -3090,7 +3090,7 @@
     {
       "id": "307",
       "name": "PARCHE COLD PATCH (M 48)",
-      "reference": "",
+      "reference": "PAL-0088",
       "price": 6000,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE COLD PATCH (M 48).png",
@@ -3100,7 +3100,7 @@
     {
       "id": "308",
       "name": "PARCHE ECONOMICO - # 0",
-      "reference": "",
+      "reference": "PAL-0089",
       "price": 300,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE 0 - 2 - 3.jpeg",
@@ -3120,7 +3120,7 @@
     {
       "id": "310",
       "name": "PARCHE ECONOMICO - # 2",
-      "reference": "",
+      "reference": "PAL-0090",
       "price": 500,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE 0 - 2 - 3.jpeg",
@@ -3130,7 +3130,7 @@
     {
       "id": "311",
       "name": "PARCHE ECONOMICO - # 3",
-      "reference": "",
+      "reference": "PAL-0091",
       "price": 600,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE 0 - 2 - 3.jpeg",
@@ -3140,7 +3140,7 @@
     {
       "id": "312",
       "name": "PARCHE ECONOMICO - # 6",
-      "reference": "",
+      "reference": "PAL-0092",
       "price": 1100,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE ECONOMICO - # 6.png",
@@ -3160,7 +3160,7 @@
     {
       "id": "314",
       "name": "PARCHE RUBBER - # 1",
-      "reference": "",
+      "reference": "PAL-0093",
       "price": 403,
       "category": "Parches",
       "image": "",
@@ -3170,7 +3170,7 @@
     {
       "id": "315",
       "name": "PARCHE RUBBER - # 110",
-      "reference": "",
+      "reference": "PAL-0094",
       "price": 4124,
       "category": "Parches",
       "image": "",
@@ -3180,7 +3180,7 @@
     {
       "id": "316",
       "name": "PARCHE RUBBER - # 112",
-      "reference": "",
+      "reference": "PAL-0095",
       "price": 5900,
       "category": "Parches",
       "image": "",
@@ -3190,7 +3190,7 @@
     {
       "id": "317",
       "name": "PARCHE RUBBER - # 114",
-      "reference": "",
+      "reference": "PAL-0096",
       "price": 6750,
       "category": "Parches",
       "image": "",
@@ -3200,7 +3200,7 @@
     {
       "id": "318",
       "name": "PARCHE RUBBER - # 125",
-      "reference": "",
+      "reference": "PAL-0097",
       "price": 11000,
       "category": "Parches",
       "image": "",
@@ -3210,7 +3210,7 @@
     {
       "id": "319",
       "name": "PARCHE RUBBER - # 135",
-      "reference": "",
+      "reference": "PAL-0098",
       "price": 16000,
       "category": "Parches",
       "image": "",
@@ -3220,7 +3220,7 @@
     {
       "id": "320",
       "name": "PARCHE RUBBER - # 142",
-      "reference": "",
+      "reference": "PAL-0099",
       "price": 21500,
       "category": "Parches",
       "image": "",
@@ -3230,7 +3230,7 @@
     {
       "id": "321",
       "name": "PARCHE RUBBER - # 145",
-      "reference": "",
+      "reference": "PAL-0100",
       "price": 28400,
       "category": "Parches",
       "image": "",
@@ -3240,7 +3240,7 @@
     {
       "id": "322",
       "name": "PARCHE RUBBER - # 2",
-      "reference": "",
+      "reference": "PAL-0101",
       "price": 793,
       "category": "Parches",
       "image": "",
@@ -3250,7 +3250,7 @@
     {
       "id": "323",
       "name": "PARCHE RUBBER - # 3",
-      "reference": "",
+      "reference": "PAL-0102",
       "price": 900,
       "category": "Parches",
       "image": "",
@@ -3260,7 +3260,7 @@
     {
       "id": "324",
       "name": "PARCHE RUBBER - # 6",
-      "reference": "",
+      "reference": "PAL-0103",
       "price": 1500,
       "category": "Parches",
       "image": "",
@@ -3270,7 +3270,7 @@
     {
       "id": "325",
       "name": "PARCHE RUBBER - # 8",
-      "reference": "",
+      "reference": "PAL-0104",
       "price": 2000,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE RUBBER - # 8.png",
@@ -3320,7 +3320,7 @@
     {
       "id": "330",
       "name": "PASTILLA FRENO - CRYPTON 115/YBR/NMAX TRA",
-      "reference": "",
+      "reference": "PAL-0105",
       "price": 4900,
       "category": "Frenos",
       "image": "",
@@ -3370,7 +3370,7 @@
     {
       "id": "334",
       "name": "PEGANTE COLA VULK (N)",
-      "reference": "",
+      "reference": "PAL-0106",
       "price": 54300,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE COLA VULK (N).png",
@@ -3380,7 +3380,7 @@
     {
       "id": "335",
       "name": "PEGANTE RUBER VULK (1L)",
-      "reference": "",
+      "reference": "PAL-0107",
       "price": 45000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE RUBER VULK (1L).png",
@@ -3390,7 +3390,7 @@
     {
       "id": "336",
       "name": "PEGANTE RUBER VULK (200ML)",
-      "reference": "",
+      "reference": "PAL-0108",
       "price": 12000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE RUBER VULK (200ML).png",
@@ -3400,7 +3400,7 @@
     {
       "id": "337",
       "name": "PEGANTE TUBO",
-      "reference": "",
+      "reference": "PAL-0109",
       "price": 1200,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE TUBO.png",
@@ -3420,7 +3420,7 @@
     {
       "id": "339",
       "name": "PIEDRA TIPO BOM BOM",
-      "reference": "",
+      "reference": "PAL-0110",
       "price": 12200,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PIEDRA TIPO BOM BOM.jpg",
@@ -3430,7 +3430,7 @@
     {
       "id": "340",
       "name": "PITO 12V",
-      "reference": "",
+      "reference": "PAL-0111",
       "price": 5900,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/PITO 12V.png",
@@ -3440,7 +3440,7 @@
     {
       "id": "341",
       "name": "PITORRO CABEZA DE INDIO",
-      "reference": "",
+      "reference": "PAL-0112",
       "price": 6800,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PITORRO CABEZA DE INDIO.png",
@@ -3480,7 +3480,7 @@
     {
       "id": "345",
       "name": "PULPOS ANCHOS NEGROS 2 METROS",
-      "reference": "",
+      "reference": "PAL-0113",
       "price": 2600,
       "category": "Lujo y accesorios",
       "image": "./imagenes/repuestos/lujo-y-accesorios/PULPOS ANCHOS NEGROS 2 METROS.png",
@@ -3490,7 +3490,7 @@
     {
       "id": "346",
       "name": "RACORES PARA ACOPLE RAPIDO",
-      "reference": "",
+      "reference": "PAL-0114",
       "price": 4300,
       "category": "Lujo y accesorios",
       "image": "./imagenes/repuestos/lujo-y-accesorios/RACORES PARA ACOPLE RAPIDO.png",
@@ -3610,7 +3610,7 @@
     {
       "id": "358",
       "name": "REPOSAPIE DELANTERO ECO 100 DELUX ES",
-      "reference": "",
+      "reference": "PAL-0115",
       "price": 18600,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/REPOSAPIE DELANTERO ECO100 DELUX ES.png",
@@ -3660,7 +3660,7 @@
     {
       "id": "363",
       "name": "REPUESTO AGUJA",
-      "reference": "",
+      "reference": "PAL-0116",
       "price": 3800,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/REPUESTO AGUJA.png",
@@ -3690,7 +3690,7 @@
     {
       "id": "366",
       "name": "SACA VALVULAS",
-      "reference": "",
+      "reference": "PAL-0117",
       "price": 20000,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/SACA VALVULAS.png",
@@ -3780,7 +3780,7 @@
     {
       "id": "375",
       "name": "SOCKET STOP 3 CABLES",
-      "reference": "",
+      "reference": "PAL-0118",
       "price": 1200,
       "category": "Baterías y electricidad",
       "image": "",
@@ -3790,7 +3790,7 @@
     {
       "id": "376",
       "name": "SOCKET TRICETA H4 LOZA",
-      "reference": "",
+      "reference": "PAL-0119",
       "price": 2000,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/SOCKET TRICETA H4 LOZA.png",
@@ -3840,7 +3840,7 @@
     {
       "id": "381",
       "name": "TACOS RUBBER MOTO",
-      "reference": "",
+      "reference": "PAL-0120",
       "price": 2100,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TACOS RUBBER MOTO.png",
@@ -3850,7 +3850,7 @@
     {
       "id": "382",
       "name": "TACOS RUBBER VULK CARRO",
-      "reference": "",
+      "reference": "PAL-0121",
       "price": 1671,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TACOS RUBBER VULK CARRO.png",
@@ -3870,7 +3870,7 @@
     {
       "id": "384",
       "name": "TAPA VALVULA CROMADA",
-      "reference": "",
+      "reference": "PAL-0122",
       "price": 86,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/TAPA VALVULA CROMADA.png",
@@ -3910,7 +3910,7 @@
     {
       "id": "388",
       "name": "TARRAJA CRUCETA",
-      "reference": "",
+      "reference": "PAL-0123",
       "price": 2600,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TARRAJA CRUCETA.png",
@@ -3960,7 +3960,7 @@
     {
       "id": "393",
       "name": "TENSOR CADENA DR AKT110-AKT FLEX PAR",
-      "reference": "",
+      "reference": "PAL-0124",
       "price": 2800,
       "category": "Tensores cadena",
       "image": "./imagenes/repuestos/tensores-cadena/TENSOR CADENA DR AKT110-AKTFLEX PAR.png",
@@ -3970,7 +3970,7 @@
     {
       "id": "394",
       "name": "TENSOR CADENA DR SUZUKI BEST/VIVAX PAR",
-      "reference": "",
+      "reference": "PAL-0125",
       "price": 8000,
       "category": "Tensores cadena",
       "image": "./imagenes/repuestos/tensores-cadena/TENSOR CADENA DR SUZUKI BEST-VIVAX PAR.png",
@@ -3990,7 +3990,7 @@
     {
       "id": "396",
       "name": "TENSOR CADENA SUZUKI AX100-AX",
-      "reference": "",
+      "reference": "PAL-0126",
       "price": 4500,
       "category": "Tensores cadena",
       "image": "./imagenes/repuestos/tensores-cadena/TENSOR CADENA SUZUKI AX100-AX.png",
@@ -4000,7 +4000,7 @@
     {
       "id": "397",
       "name": "TENSOR CADENA YAMAHA CRYPTON 115/115FI PAR",
-      "reference": "",
+      "reference": "PAL-0127",
       "price": 3000,
       "category": "Tensores cadena",
       "image": "./imagenes/repuestos/tensores-cadena/TENSOR CADENA YAMAHA CRYPTON 115-115FI PAR.png",
@@ -4010,7 +4010,7 @@
     {
       "id": "398",
       "name": "TENSOR CADENA YAMAHA RX115 IZQ/DER",
-      "reference": "",
+      "reference": "PAL-0128",
       "price": 7000,
       "category": "Tensores cadena",
       "image": "./imagenes/repuestos/tensores-cadena/TENSOR CADENA YAMAHA RE115 IZQ-DER.png",
@@ -4020,7 +4020,7 @@
     {
       "id": "399",
       "name": "TIZA",
-      "reference": "",
+      "reference": "PAL-0129",
       "price": 2900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TIZA.png",
@@ -4090,7 +4090,7 @@
     {
       "id": "406",
       "name": "TORNILLO DE LUJO VERDE",
-      "reference": "",
+      "reference": "PAL-0130",
       "price": 16500,
       "category": "Lujo y accesorios",
       "image": "./imagenes/repuestos/lujo-y-accesorios/TORNILLO DE LUJO.png",
@@ -4110,7 +4110,7 @@
     {
       "id": "408",
       "name": "TROMPO STOP DELANTERO ECO DELUXE",
-      "reference": "",
+      "reference": "PAL-0131",
       "price": 3600,
       "category": "Baterías y electricidad",
       "image": "./imagenes/repuestos/baterias-y-electricidad/TROMPO STOP DELANTERO ECO DELUXE.png",
@@ -4190,7 +4190,7 @@
     {
       "id": "416",
       "name": "VALVULA CROMADA CURVA",
-      "reference": "",
+      "reference": "PAL-0132",
       "price": 2500,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA CROMADA CURVA.png",
@@ -4210,7 +4210,7 @@
     {
       "id": "418",
       "name": "VALVULA ORING (V3-206 S)",
-      "reference": "",
+      "reference": "PAL-0133",
       "price": 5000,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA ORING (V3-206 S).png",
@@ -4240,7 +4240,7 @@
     {
       "id": "421",
       "name": "VALVULA PVR-70 (MOTO ELECTRICA) MV",
-      "reference": "",
+      "reference": "PAL-0134",
       "price": 1800,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA PVR-70 (MOTO ELECTRICA) MV.png",
@@ -4250,7 +4250,7 @@
     {
       "id": "422",
       "name": "VALVULA SENSOR",
-      "reference": "",
+      "reference": "PAL-0135",
       "price": 9300,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA SENSOR.png",
@@ -4260,7 +4260,7 @@
     {
       "id": "423",
       "name": "VALVULA TR 413",
-      "reference": "",
+      "reference": "PAL-0136",
       "price": 600,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR 413.png",
@@ -4270,7 +4270,7 @@
     {
       "id": "424",
       "name": "VALVULA TR 618-A",
-      "reference": "",
+      "reference": "PAL-0137",
       "price": 9300,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR 618-A.png",
@@ -4280,7 +4280,7 @@
     {
       "id": "425",
       "name": "VALVULA TR-218A",
-      "reference": "",
+      "reference": "PAL-0138",
       "price": 10000,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR-218A.png",
@@ -4300,7 +4300,7 @@
     {
       "id": "427",
       "name": "VALVULA TR-414",
-      "reference": "",
+      "reference": "PAL-0139",
       "price": 750,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR-414.png",
@@ -4310,7 +4310,7 @@
     {
       "id": "428",
       "name": "VALVULA TR415",
-      "reference": "",
+      "reference": "PAL-0140",
       "price": 1000,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR415.png",
@@ -4320,7 +4320,7 @@
     {
       "id": "429",
       "name": "VALVULA TR-573",
-      "reference": "",
+      "reference": "PAL-0141",
       "price": 5600,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR-573.png",
@@ -4340,7 +4340,7 @@
     {
       "id": "431",
       "name": "VARILLA FRENO AX 100",
-      "reference": "",
+      "reference": "PAL-0142",
       "price": 2500,
       "category": "Frenos",
       "image": "",
@@ -4360,7 +4360,7 @@
     {
       "id": "433",
       "name": "VARILLA FRENO ECO DELUXE",
-      "reference": "",
+      "reference": "PAL-0143",
       "price": 2400,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/VARILLA FRENO ECO DELUXE.png",
@@ -4370,7 +4370,7 @@
     {
       "id": "434",
       "name": "VARILLA FRENO FZ 16",
-      "reference": "",
+      "reference": "PAL-0144",
       "price": 2400,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/VARILLA FRENO FZ 16.png",
@@ -4380,7 +4380,7 @@
     {
       "id": "435",
       "name": "VARILLA FRENO LIBERO 125",
-      "reference": "",
+      "reference": "PAL-0145",
       "price": 2200,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/VARILLA FRENO LIBERO 125.png",
@@ -4390,7 +4390,7 @@
     {
       "id": "436",
       "name": "VARILLA FRENO PULSAR 135",
-      "reference": "",
+      "reference": "PAL-0146",
       "price": 2400,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/VARILLA FRENO PULSAR 135.png",
@@ -4409,7 +4409,7 @@
     },
     {
       "name": "ACEITE 20W-50 MINERAL SPORT - THUNDER 1L SJ",
-      "reference": "",
+      "reference": "PAL-0147",
       "price": 225300,
       "category": "Aceites y lubricantes",
       "image": "",
@@ -4429,7 +4429,7 @@
     },
     {
       "name": "CADENA 420-114L",
-      "reference": "",
+      "reference": "PAL-0148",
       "price": 28600,
       "category": "Bujes y cadenas",
       "image": "",
@@ -4439,7 +4439,7 @@
     },
     {
       "name": "CRUCETA ECONOMICA CENTAURO",
-      "reference": "",
+      "reference": "PAL-0149",
       "price": 32900,
       "category": "Repuestos",
       "image": "",
@@ -4449,7 +4449,7 @@
     },
     {
       "name": "LLANTA 275/17 TT KONTROL",
-      "reference": "",
+      "reference": "PAL-0150",
       "price": 82571,
       "category": "Llantas",
       "image": "",
@@ -4459,7 +4459,7 @@
     },
     {
       "name": "LLANTA 275/18 TT KONTROL",
-      "reference": "",
+      "reference": "PAL-0151",
       "price": 84714,
       "category": "Llantas",
       "image": "",
@@ -4469,7 +4469,7 @@
     },
     {
       "name": "LLANTA 300/17 TT KONTROL",
-      "reference": "",
+      "reference": "PAL-0152",
       "price": 86429,
       "category": "Llantas",
       "image": "",
@@ -4479,7 +4479,7 @@
     },
     {
       "name": "LLANTA 300/18 TT KONYTOL",
-      "reference": "",
+      "reference": "PAL-0153",
       "price": 90000,
       "category": "Llantas",
       "image": "",
@@ -4489,7 +4489,7 @@
     },
     {
       "name": "LLANTA 300/18 TT WANDA",
-      "reference": "",
+      "reference": "PAL-0154",
       "price": 98143,
       "category": "Llantas",
       "image": "",
@@ -4499,7 +4499,7 @@
     },
     {
       "name": "LLANTA 350/16 KW111",
-      "reference": "",
+      "reference": "PAL-0155",
       "price": 107561,
       "category": "Llantas",
       "image": "",
@@ -4509,7 +4509,7 @@
     },
     {
       "name": "LLANTA 400/8 TT KW109",
-      "reference": "",
+      "reference": "PAL-0156",
       "price": 92857,
       "category": "Llantas",
       "image": "",
@@ -4519,7 +4519,7 @@
     },
     {
       "name": "LLANTA 80/100-14",
-      "reference": "",
+      "reference": "PAL-0157",
       "price": 82400,
       "category": "Llantas",
       "image": "",
@@ -4659,7 +4659,7 @@
     },
     {
       "name": "LLANTA KONTROL 110/80-18 TT TACHE",
-      "reference": "",
+      "reference": "PAL-0158",
       "price": 119500,
       "category": "Llantas",
       "image": "",
@@ -4689,7 +4689,7 @@
     },
     {
       "name": "LLANTA KONTROL 300/18 TT /NKD125",
-      "reference": "",
+      "reference": "PAL-0159",
       "price": 97000,
       "category": "Llantas",
       "image": "",
@@ -4709,7 +4709,7 @@
     },
     {
       "name": "LLANTA KONTROL 90/90-19 TT",
-      "reference": "",
+      "reference": "PAL-0160",
       "price": 92000,
       "category": "Llantas",
       "image": "",
@@ -4729,7 +4729,7 @@
     },
     {
       "name": "LLANTA KONTROL300/18 TL",
-      "reference": "",
+      "reference": "PAL-0161",
       "price": 111600,
       "category": "Llantas",
       "image": "",
@@ -4819,7 +4819,7 @@
     },
     {
       "name": "LLANTA QUEEN 110/80-18 TL LAGARTO",
-      "reference": "",
+      "reference": "PAL-0162",
       "price": 175500,
       "category": "Llantas",
       "image": "",
@@ -4829,7 +4829,7 @@
     },
     {
       "name": "LLANTA QUEEN 250/18 TT",
-      "reference": "",
+      "reference": "PAL-0163",
       "price": 81600,
       "category": "Llantas",
       "image": "",
@@ -4839,7 +4839,7 @@
     },
     {
       "name": "LLANTA QUEEN 300/17 TT TRIAL",
-      "reference": "",
+      "reference": "PAL-0164",
       "price": 87000,
       "category": "Llantas",
       "image": "",
@@ -4849,7 +4849,7 @@
     },
     {
       "name": "LLANTA QUEEN 90/90-18",
-      "reference": "",
+      "reference": "PAL-0165",
       "price": 113400,
       "category": "Llantas",
       "image": "",
