@@ -4866,6 +4866,46 @@
       "image": "",
       "stock": 10,
       "available": true
+    },
+    {
+      "id": "487",
+      "name": "LLANTA PANTHER 275/17 TL TIPO PIRELLI",
+      "reference": "GEO217",
+      "price": 68000,
+      "category": "Llantas",
+      "image": "",
+      "stock": 3,
+      "available": true
+    },
+    {
+      "id": "488",
+      "name": "LLANTA PANTHER 275/18 TL TIPO PIRELLI",
+      "reference": "GEO214",
+      "price": 69700,
+      "category": "Llantas",
+      "image": "",
+      "stock": 18,
+      "available": true
+    },
+    {
+      "id": "489",
+      "name": "NEUMATICO HINDUSTAN 400/8",
+      "reference": "CA1242",
+      "price": 11800,
+      "category": "Neumáticos",
+      "image": "",
+      "stock": 13,
+      "available": true
+    },
+    {
+      "id": "490",
+      "name": "NEUMATICO HINDUSTAN 410/17",
+      "reference": "CA1435",
+      "price": 12600,
+      "category": "Neumáticos",
+      "image": "",
+      "stock": 3,
+      "available": true
     }
   ]
 }
