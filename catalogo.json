@@ -21,7 +21,7 @@
       "id": "1",
       "name": "ACEITE 20W-50 / 5000",
       "reference": "PAL-0001",
-      "price": 28800,
+      "price": 29800,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE 20W50 5000.png",
       "stock": 0,
@@ -31,7 +31,7 @@
       "id": "2",
       "name": "ACEITE 20W-50 / 5100",
       "reference": "PAL-0002",
-      "price": 373300,
+      "price": 31200,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE 20W50 -5100.png",
       "stock": 0,
@@ -74,8 +74,8 @@
       "price": 24500,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/ACEITE MOBIL 4T 20W-50-R++-UND.png",
-      "available": false,
-      "stock": 0
+      "available": true,
+      "stock": 12
     },
     {
       "id": "128",
@@ -134,8 +134,8 @@
       "price": 4200,
       "category": "Aceites y lubricantes",
       "image": "./imagenes/aceites y filtros/LIQUIDO PARA FRENOS DOT 4 120CC.png",
-      "stock": 0,
-      "available": false
+      "stock": 12,
+      "available": true
     },
     {
       "name": "ACEITE 20W-50 MINERAL SPORT - THUNDER 1L SJ",
@@ -244,8 +244,8 @@
       "price": 2500,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/KIT TORNILLOS SPORCKET AKT NKD NORTH PANTHR.png",
-      "stock": 0,
-      "available": false
+      "stock": 5,
+      "available": true
     },
     {
       "id": "197",
@@ -254,7 +254,7 @@
       "price": 1900,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/KIT TORNILLO SPORCKET EVOL HONDA CB110-ECODELUX.png",
-      "stock": 1,
+      "stock": 6,
       "available": true
     },
     {
@@ -274,7 +274,7 @@
       "price": 1550,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/MANGUERA GASOLINA X(1M).jpg",
-      "stock": 45,
+      "stock": 65,
       "available": true
     },
     {
@@ -324,8 +324,8 @@
       "price": 18600,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/REPOSAPIE DELANTERO ECO100 DELUX ES.png",
-      "stock": 0,
-      "available": false
+      "stock": 2,
+      "available": true
     },
     {
       "id": "359",
@@ -344,8 +344,8 @@
       "price": 10800,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/REPOSAPIE TRASERO BOXER CT-CRYPTON110-CBF125-150.png",
-      "stock": 0,
-      "available": false
+      "stock": 3,
+      "available": true
     },
     {
       "id": "361",
@@ -354,8 +354,8 @@
       "price": 9200,
       "category": "Repuestos",
       "image": "./imagenes/repuestos/repuestos/REPOSAPIE TRASERO CB110.png",
-      "stock": 0,
-      "available": false
+      "stock": 3,
+      "available": true
     },
     {
       "id": "362",
@@ -388,14 +388,24 @@
       "id": "443"
     },
     {
+      "id": "492",
+      "name": "MANGUERA GASOLINA POR (1M) AZUL",
+      "reference": "8804",
+      "price": 1600,
+      "category": "Repuestos",
+      "image": "",
+      "stock": 20,
+      "available": true
+    },
+    {
       "id": "27",
       "name": "BANDA C70/BEST/AX4/VIVA R EVOLUTION",
       "reference": "7005",
       "price": 10900,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA C70-BEST-AX4-VIVA R EVOLUTION.png",
-      "stock": 0,
-      "available": false
+      "stock": 10,
+      "available": true
     },
     {
       "id": "28",
@@ -424,7 +434,7 @@
       "price": 10900,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA FRENO AX-100-115-BOXER CT-DISCOVER100.png",
-      "stock": 7,
+      "stock": 17,
       "available": true
     },
     {
@@ -434,8 +444,8 @@
       "price": 10900,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/BANDA FRENO - C90-AKT110-ECODELUXE TRASERA.png",
-      "stock": 0,
-      "available": false
+      "stock": 25,
+      "available": true
     },
     {
       "id": "32",
@@ -494,7 +504,7 @@
       "price": 5100,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/PASTILLA DE FRENO EVOL PULSAR 135-180-FZ16-FZ2.0-FZ150.png",
-      "stock": 1,
+      "stock": 7,
       "available": true
     },
     {
@@ -534,7 +544,7 @@
       "price": 7000,
       "category": "Frenos",
       "image": "./imagenes/repuestos/frenos/PASTILLA DE FRENO AGILITY 125-TS125-XTZ125 NORTH PANTHER.png",
-      "stock": 2,
+      "stock": 8,
       "available": true
     },
     {
@@ -1234,7 +1244,7 @@
       "price": 62600,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO099.webp",
-      "stock": 8,
+      "stock": 2,
       "available": true
     },
     {
@@ -1284,7 +1294,7 @@
       "price": 76100,
       "category": "Llantas",
       "image": "./imagenes/llantas/GEO025.webp",
-      "stock": 14,
+      "stock": 8,
       "available": true
     },
     {
@@ -1623,7 +1633,7 @@
       "price": 90700,
       "category": "Llantas",
       "image": "",
-      "stock": 10,
+      "stock": 4,
       "available": true,
       "id": "460"
     },
@@ -1884,7 +1894,7 @@
       "price": 69700,
       "category": "Llantas",
       "image": "",
-      "stock": 18,
+      "stock": 12,
       "available": true
     },
     {
@@ -2114,7 +2124,7 @@
       "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 250-17.webp",
-      "stock": 36,
+      "stock": 24,
       "available": true
     },
     {
@@ -2144,7 +2154,7 @@
       "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 275-300-17.webp",
-      "stock": 457,
+      "stock": 402,
       "available": true
     },
     {
@@ -2154,7 +2164,7 @@
       "price": 8900,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 275-300-18.webp",
-      "stock": 119,
+      "stock": 69,
       "available": true
     },
     {
@@ -2164,7 +2174,7 @@
       "price": 10300,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 300-19.webp",
-      "stock": 47,
+      "stock": 39,
       "available": true
     },
     {
@@ -2174,7 +2184,7 @@
       "price": 10500,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 300-21.webp",
-      "stock": 47,
+      "stock": 41,
       "available": true
     },
     {
@@ -2214,7 +2224,7 @@
       "price": 11500,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 410-17.webp",
-      "stock": 92,
+      "stock": 80,
       "available": true
     },
     {
@@ -2234,8 +2244,8 @@
       "price": 12400,
       "category": "Neumáticos",
       "image": "./imagenes/neumáticos/NEUMATICO PANTHER 452-12.webp",
-      "stock": 2,
-      "available": true
+      "stock": 0,
+      "available": false
     },
     {
       "id": "294",
@@ -2264,7 +2274,7 @@
       "price": 11800,
       "category": "Neumáticos",
       "image": "",
-      "stock": 13,
+      "stock": 1,
       "available": true
     },
     {
@@ -3304,8 +3314,8 @@
       "price": 11800,
       "category": "Espejos",
       "image": "./imagenes/repuestos/espejos/ESPEJO ECO DELUXE.png",
-      "stock": 0,
-      "available": false
+      "stock": 5,
+      "available": true
     },
     {
       "id": "145",
@@ -3344,8 +3354,8 @@
       "price": 3400,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 0,
-      "available": false
+      "stock": 5,
+      "available": true
     },
     {
       "id": "149",
@@ -3414,8 +3424,8 @@
       "price": 10500,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 0,
-      "available": false
+      "stock": 5,
+      "available": true
     },
     {
       "id": "156",
@@ -3464,8 +3474,18 @@
       "price": 8500,
       "category": "Guaya acelerador",
       "image": "./imagenes/repuestos/guaya-acelerador/GUAYA ACELERADOR VARIAS.png",
-      "stock": 0,
-      "available": false
+      "stock": 5,
+      "available": true
+    },
+    {
+      "id": "491",
+      "name": "GUAYA ACELERADOR YAMAHA CRYPTON 115 2010-2016 CARBURADOR",
+      "reference": "GYA515",
+      "price": 7600,
+      "category": "Guaya acelerador",
+      "image": "",
+      "stock": 5,
+      "available": true
     },
     {
       "id": "161",
@@ -3544,7 +3564,7 @@
       "price": 4900,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 4,
+      "stock": 9,
       "available": true
     },
     {
@@ -3554,8 +3574,8 @@
       "price": 5000,
       "category": "Guaya clutch",
       "image": "./imagenes/repuestos/guaya-clutch/GUAYA CLUTCH VARIAS.png",
-      "stock": 0,
-      "available": false
+      "stock": 5,
+      "available": true
     },
     {
       "id": "170",
@@ -3594,7 +3614,7 @@
       "price": 6800,
       "category": "Guaya freno",
       "image": "./imagenes/repuestos/guaya-freno/GUAYA FRENO.png",
-      "stock": 5,
+      "stock": 10,
       "available": true
     },
     {
@@ -3644,7 +3664,7 @@
       "price": 27900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CALIBRADOR RECTO LARGO 150 PSI (CENTAURO).png",
-      "stock": 7,
+      "stock": 4,
       "available": true
     },
     {
@@ -3661,7 +3681,7 @@
       "id": "103",
       "name": "CAUCHO VULCANIZANTE ECONOMICO",
       "reference": "PAL-0022",
-      "price": 13000,
+      "price": 14000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CAUCHO VULCANIZANTE ECONOMICO.png",
       "stock": 16,
@@ -3671,7 +3691,7 @@
       "id": "104",
       "name": "CAUCHO VULCANIZANTE VIPAL",
       "reference": "PAL-0023",
-      "price": 57900,
+      "price": 58000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/CAUCHO VULCANIZANTE VIPAL.png",
       "stock": 2,
@@ -3714,7 +3734,7 @@
       "price": 35800,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/INFLALLANTAS LARGO HEMBRA (35 CM) QUALITY.png",
-      "stock": 5,
+      "stock": 2,
       "available": true
     },
     {
@@ -3761,7 +3781,7 @@
       "id": "334",
       "name": "PEGANTE COLA VULK (N)",
       "reference": "PAL-0106",
-      "price": 54300,
+      "price": 55000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE COLA VULK (N).png",
       "stock": 0,
@@ -3771,7 +3791,7 @@
       "id": "335",
       "name": "PEGANTE RUBER VULK (1L)",
       "reference": "PAL-0107",
-      "price": 45000,
+      "price": 50000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE RUBER VULK (1L).png",
       "stock": 1,
@@ -3781,7 +3801,7 @@
       "id": "336",
       "name": "PEGANTE RUBER VULK (200ML)",
       "reference": "PAL-0108",
-      "price": 12000,
+      "price": 13000,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE RUBER VULK (200ML).png",
       "stock": 20,
@@ -3791,7 +3811,7 @@
       "id": "337",
       "name": "PEGANTE TUBO",
       "reference": "PAL-0109",
-      "price": 1200,
+      "price": 1500,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/PEGANTE TUBO.png",
       "stock": 26,
@@ -3874,7 +3894,7 @@
       "price": 1900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TACOS SELLOMATIC THUMBS.webp",
-      "stock": 150,
+      "stock": 110,
       "available": true
     },
     {
@@ -3914,7 +3934,7 @@
       "price": 2900,
       "category": "Insumos",
       "image": "./imagenes/repuestos/insumos/TIZA.png",
-      "stock": 15,
+      "stock": 14,
       "available": true
     },
     {
@@ -4114,7 +4134,7 @@
       "price": 4600,
       "category": "Manigueta",
       "image": "./imagenes/repuestos/manigueta/MANIGUETA.png",
-      "stock": 3,
+      "stock": 17,
       "available": true
     },
     {
@@ -4254,7 +4274,7 @@
       "price": 400,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE 0 - 2 - 3.jpeg",
-      "stock": 1080,
+      "stock": 1050,
       "available": true
     },
     {
@@ -4401,7 +4421,7 @@
       "id": "324",
       "name": "PARCHE RUBBER - # 6",
       "reference": "PAL-0103",
-      "price": 1500,
+      "price": 800,
       "category": "Parches",
       "image": "",
       "stock": 0,
@@ -4411,7 +4431,7 @@
       "id": "325",
       "name": "PARCHE RUBBER - # 8",
       "reference": "PAL-0104",
-      "price": 2000,
+      "price": 1400,
       "category": "Parches",
       "image": "./imagenes/repuestos/parches/PARCHE RUBBER - # 8.png",
       "stock": 0,
@@ -4534,7 +4554,7 @@
       "price": 2000,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 16,
+      "stock": 76,
       "available": true
     },
     {
@@ -4604,7 +4624,7 @@
       "price": 3800,
       "category": "Rodamientos",
       "image": "./imagenes/repuestos/rodamientos/BALINERA EVOL.png",
-      "stock": 2,
+      "stock": 12,
       "available": true
     },
     {
@@ -4764,7 +4784,7 @@
       "price": 2500,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA CROMADA CURVA.png",
-      "stock": 62,
+      "stock": 59,
       "available": true
     },
     {
@@ -4774,7 +4794,7 @@
       "price": 2500,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA CROMADA RECTA V-5 (L).png",
-      "stock": 45,
+      "stock": 25,
       "available": true
     },
     {
@@ -4834,7 +4854,7 @@
       "price": 600,
       "category": "Válvulas",
       "image": "./imagenes/repuestos/valvulas/VALVULA TR 413.png",
-      "stock": 379,
+      "stock": 371,
       "available": true
     },
     {
